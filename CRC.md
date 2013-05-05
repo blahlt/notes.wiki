@@ -115,7 +115,7 @@ Daugyba:
 Dalyba:
 
 <pre>
-100110 / 101 = 1011 ir liekada 1
+100110 / 101 = 1011 ir liekana 1
 </pre>
 
 <pre>
