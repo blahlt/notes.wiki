@@ -2,7 +2,9 @@
 
 * [Apie CRC (Cyclic Redundancy Check)](#aboutcrc)
 * [CRC-1](#crc1)
+* [CRC algebra](#crcalgebra)
 * [CRC skaičiavimas](#crccalculate)
+* [CRC algoritmo implementacija](#crcalgorithm)
 * [Nuorodos](#crclinks)
 
 <h2 id="aboutcrc">Apie CRC (Cyclic Redundancy Check)</h2>
@@ -50,7 +52,138 @@ Paprasčiausias (taip pat ir mažiausiai patikimas) CRC metodas aptikti perdavim
   </tr>
 </table>
 
+
+<h2 id="crcalgebra">"CRC algebra"</h2>
+Dviejų skaičių sudėtis "CRC aritmetikoje" yra lygiai tokia pat kaip paprasta binarinė sudėtis tik rezultatas turi būti moduliu 2. Paprastai tariant, tai reiškia, kad kiekviena atitinkama bitų pora duoda atitinkamą rezultatą, kuris neįtakoja kitų bitų rezultato. Atitinkami bitai sudedami pagal tokias taisykles:
+
+<pre>
+0+0=0
+0+1=1
+1+0=1
+1+1=0 (bet ne 10)
+</pre>
+
+Pavyzdžiui:
+
+<pre>
+ 10110101011
++10010011100
+ ===========
+ 00100110111
+</pre>
+
+Atimtis atliekama analogiškai vadovaujantis tokia logika:
+
+<pre>
+0-0=0
+0-1=1 (!)
+1-0=1
+1-1=0
+</pre>
+
+Pavyzdžiui:
+
+<pre>
+ 10110101011
+-10010011100
+ ===========
+ 00100110111
+</pre>
+
+Kaip matosi iš pavyzdžiu, sudėtis ir atimtis "CRC aritmetikoje" atitinka XOR operaciją, kuri yra pati sau atvirkštinė operacija.
+
+Apibrėžus sudėti, nesunku atlikti daugybos ir dalybos veiksmus:
+
+Daugyba:
+
+<pre>
+1001 x 1011 = 1010011
+</pre>
+
+<pre>
+   1001
+  x1011
+=======
+   1001
+  1001.
+ 0000..
+1001...
+=======
+1010011
+</pre>
+
+Dalyba:
+
+<pre>
+100110 / 101 = 1011 + 1
+</pre>
+
+<pre>
+     1011
+     ======
+101) 100110
+     101,,.
+     ====,.
+      011,.
+      000,.
+      ====.
+       111.
+       101.
+       ====
+        100
+        101
+        ===
+          1 - liekana
+</pre>
+
 <h2 id="crccalculate">CRC skaičiavimas</h2>
+CRC skaičiavimas yra ne kas kita kaip "CRC algebros" dalyba. Prieš atliekant skaičiavimus yra pasirenkamas daliklis - norimo pločio (aukščiausio 1 bito pozicija. CRC-16 plotis yra 16, CRC-32 - 32 ir t.t.) polinomas.
+
+Tarkim, kad turim duomenis sudarytus is 1101011011 bitų sekos ir norim apskaičiuoti CRC-4 pagal x<sup>4</sup>+x+1 polinomą (atitinka 10011 bitų seką, o plotis yra 4). Prie duomenų sekos yra pridedama polinomo pločio skaičiaus nulinių bitų ("1101011011" + "0000" = "11010110110000") ir atlikama dalyba tarp naujai gautos sekos ir atitinkamos polinomo bitų sekos:
+
+<pre>
+           1100001010
+       ==============
+10011) 11010110110000
+       10011,,.,,....
+       =====,,.,,....
+        10011,.,,....
+        10011,.,,....
+        =====,.,,....
+         00001.,,....
+         00000.,,....
+         =====.,,....
+          00010,,....
+          00000,,....
+          =====,,....
+           00101,....
+           00000,....
+           =====,....
+            01011....
+            00000....
+            =====....
+             10110...
+             10011...
+             =====...
+              01010..
+              00000..
+              =====..
+               10100.
+               10011.
+               =====.
+                01110
+                00000
+                =====
+                 1110 - liekana (CRC kontrolinė suma)
+</pre>
+
+Trumpai tariant yra trys žingsniai:
+ * Pasirenkamas W pločio polinomas G
+ * Duomenys papildomi W skaičiumi nulinių bitų ir gauname naujus duomenis M'
+ * Atliekę dalybą M' iš G gaunam liekaną, kuri ir yra kontrolinė suma
+
+<h2 id="crcalgorithm">CRC algoritmo implementacija</h2>
+
 
 
 <h2 id="crclinks">Nuorodos</h2>
