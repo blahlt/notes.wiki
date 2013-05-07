@@ -2,9 +2,11 @@
 
 * [Apie CRC (Cyclic Redundancy Check)](#aboutcrc)
 * [CRC-1](#crc1)
-* [CRC algebra](#crcalgebra)
+* [CRC aritmetika](#crcarithmetic)
 * [CRC skaičiavimas](#crccalculate)
-* [CRC algoritmo implementacija](#crcalgorithm)
+* [Paprasta CRC algoritmo implementacija](#crcsimplealgorithm)
+* [CRC skaičiavimas naudojant lentelę](#crccalculatetable)
+* [CRC algoritmo implementacija naudojant lentelę](#crctablealgorithm)
 * [Nuorodos](#crclinks)
 
 <h2 id="aboutcrc">Apie CRC (Cyclic Redundancy Check)</h2>
@@ -14,12 +16,12 @@ Kiekvienas CRC metodas turi jį atitinkantį polinomą (CRC metodo pavadinime bi
 
 <h2 id="crc1">CRC-1</h2>
 
-Paprasčiausias (taip pat ir mažiausiai patikimas) CRC metodas aptikti perdavimo klaidas yra CRC-1. Visa CRC-1 yra perduodamų duomenų gale pridėti bitą, kuris naudojamas kaip kontrolinė suma. CRC-1 gali būti dviejų tipų: lyginis ir nelyginis. Kai naudojamas lyginis CRC-1 skaičiavimas - kontrolinės sumos bito reikšmė yra 1 tik tuo atveju, jei vienetų (bitų reikšmę) skaičius yra nelyginis (į skaičiavimą neįtraukiamas kontrolinės sumos bitas). Jei vienetų (bitų reikšmė) skaičius yra lyginis - kontrolinės sumos bito reikšmę yra 0. Nelyginio CRC-1 atveju viskas atvirkčiai: kontrolinio bito reikšmę yra 1 kai vienetų skaičius lyginis ir 0 kai - nelyginis. Lyginis CRC-1 yra specialus CRC atvejis, kur vieno bito kontrolinė suma apskaičiuojama pagal x+1 polinomą.
+Paprasčiausias (taip pat ir mažiausiai patikimas) CRC metodas aptikti perdavimo klaidas yra CRC-1. Visa CRC-1 yra perduodamų duomenų gale pridėti bitą, kuris naudojamas kaip kontrolinė suma. CRC-1 gali būti dviejų tipų: lyginis ir nelyginis. Kai naudojamas lyginis CRC-1 skaičiavimas - kontrolinės sumos bito reikšmė yra "1" (loginis vienetas) tik tuo atveju, jei "1" (loginių vienetų) skaičius yra nelyginis (į skaičiavimą neįtraukiamas kontrolinės sumos bitas). Jei "1" (loginių vienetų) skaičius yra lyginis - kontrolinės sumos bito reikšmę yra "0" (loginis nulis). Nelyginio CRC-1 atveju viskas atvirkčiai: kontrolinio bito reikšmę yra "1" (loginis vienetas) kai "1" (loginių vienetų) skaičius lyginis ir "0" (loginis nulis) kai - nelyginis. Lyginis CRC-1 yra specialus CRC atvejis, kur vieno bito kontrolinė suma apskaičiuojama pagal x+1 polinomą.
 
 <table>
   <tr>
     <th rowspan="2">9 bitai duomenų</th>
-    <th rowspan="2">vienetų suma</th>
+    <th rowspan="2">"1" (loginių vienetų) suma</th>
     <th colspan="2">perduodami duomenys su kontroline suma (10 bitų)</th>
   </tr>
   <tr>
@@ -53,14 +55,14 @@ Paprasčiausias (taip pat ir mažiausiai patikimas) CRC metodas aptikti perdavim
 </table>
 
 
-<h2 id="crcalgebra">"CRC algebra"</h2>
+<h2 id="crcarithmetic">"CRC aritmetika"</h2>
 Dviejų skaičių sudėtis "CRC aritmetikoje" yra lygiai tokia pat kaip paprasta binarinė sudėtis tik rezultatas turi būti moduliu 2. Paprastai tariant, tai reiškia, kad kiekviena atitinkama bitų pora duoda atitinkamą rezultatą, kuris neįtakoja kitų bitų rezultato. Atitinkami bitai sudedami pagal tokias taisykles:
 
 <pre>
 0+0=0
 0+1=1
 1+0=1
-1+1=0 (bet ne 10)
+1+1=0 (bet ne 10<sub>2</sub>, nes 10<sub>2</sub> mod 2<sub>10</sub> = 0)
 </pre>
 
 Pavyzdžiui:
@@ -137,7 +139,7 @@ Dalyba:
 </pre>
 
 <h2 id="crccalculate">CRC skaičiavimas</h2>
-CRC skaičiavimas yra ne kas kita kaip "CRC algebros" dalyba. Prieš atliekant skaičiavimus yra pasirenkamas daliklis - norimo pločio (aukščiausio 1 bito pozicija. CRC-16 plotis yra 16, CRC-32 - 32 ir t.t.) polinomas.
+CRC skaičiavimas yra ne kas kita kaip "CRC aritmetikos" dalyba. Prieš atliekant skaičiavimus yra pasirenkamas daliklis - norimo pločio (aukščiausio 1 bito pozicija. CRC-16 plotis yra 16, CRC-32 - 32 ir t.t.) polinomas.
 
 Tarkim, kad turim duomenis sudarytus is 1101011011 bitų sekos ir norim apskaičiuoti CRC-4 pagal x<sup>4</sup>+x+1 polinomą (atitinka 10011 bitų seką, o plotis yra 4). Prie duomenų sekos yra pridedama polinomo pločio skaičiaus nulinių bitų ("1101011011" + "0000" = "11010110110000") ir atlikama dalyba tarp naujai gautos sekos ir atitinkamos polinomo bitų sekos:
 
@@ -182,9 +184,17 @@ Trumpai tariant yra trys žingsniai:
  * Duomenys papildomi W skaičiumi nulinių bitų ir gauname naujus duomenis M'
  * Atliekę dalybą M' iš G gaunam liekaną, kuri ir yra kontrolinė suma
 
-<h2 id="crcalgorithm">CRC algoritmo implementacija</h2>
+<h2 id="crcsimplealgorithm">Paprasta CRC algoritmo implementacija</h2>
 
+[TODO]
 
+<h2 id="crccalculatetable">CRC skaičiavimas naudojant lentelę</h2>
+
+[TODO]
+
+<h2 id="crctablealgorithm">CRC algoritmo implementacija naudojant lentelę</h2>
+
+[TODO]
 
 <h2 id="crclinks">Nuorodos</h2>
 http://www.maximintegrated.com/app-notes/index.mvp/id/3969
