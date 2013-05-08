@@ -8,7 +8,7 @@ Atsakymai SPI rėžime gali būti trijų formatų: R1, R1b ir R2.
 
 <h3>R1 atsakymo formatas</h3>
 
-R1 formato atsakymą sudaro 8 bitai:
+R1 formato atsakymą sudaro 1 baitą (8 bitus):
 
 <table>
   <tr>
@@ -64,12 +64,113 @@ R1 formato atsakymą sudaro 8 bitai:
   </tr>
 </table>
 
-
 <h3>R1b atsakymo formatas</h3>
 
 R1b formatas identiškas R1 tik perduoda užimtumo signalą (angl. busy signal). Užimtumo signalas (busy signal) gali būti bet kuris bitas, todėl kortelė galės priimti naujas komandas tik tada kai R1b formato atsakymo reikšmė bus 0 (visi 8 atsakymo bitai "0")
 
 <h3>R2 atsakymo formatas</h3>
+
+R2 formato atsakymas užima 2 baitus (16 bitų).
+
+<table>
+  <tr>
+    <td colspan="8">1 baitas</td>
+    <td colspan="8">2 baitas</td>
+  </tr>
+  <tr>
+    <td>15 (7)</td><td>14 (6)</td><td>13 (5)</td><td>12 (4)</td><td>11 (3)</td><td>10 (2)</td><td>9 (1)</td><td>8 (0)</td>
+    <td>7</td><td>6</td><td>5</td><td>4</td><td>3</td><td>2</td><td>1</td><td>0</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>Bito numeris</th>
+    <th>Pavadinimas</th>
+    <th>Aprašymas<th>
+  </tr>
+  <tr>
+    <td>8 (0)</td>
+    <td>Budėjimo režimas (angl. In idle state)</td>
+    <td>Kaip R1</td>
+  </tr>
+  <tr>
+    <td>9 (1)</td>
+    <td> (angl. Erase reset)</td>
+    <td>Kaip R1</td>
+  </tr>
+  <tr>
+    <td>10 (2)</td>
+    <td>Negalima komanda (angl. Illegal command)</td>
+    <td>Kaip R1</td>
+  </tr>
+  <tr>
+    <td>11 (3)</td>
+    <td>CRC perdavimo klaida (angl. Communication CRC error)</td>
+    <td>Kaip R1</td>
+  </tr>
+  <tr>
+    <td>12 (4)</td>
+    <td>Sekos trynimo klaida (angl. Erase sequence error)</td>
+    <td>Kaip R1</td>
+  </tr>
+  <tr>
+    <td>13 (5)</td>
+    <td>Adreso klaida (angl. Address error)</td>
+    <td>Kaip R1</td>
+  </tr>
+  <tr>
+    <td>14 (6)</td>
+    <td>Parametrų klaida (angl. Parameter error)</td>
+    <td>Kaip R1</td>
+  </tr>
+  <tr>
+    <td>(15) 7</td>
+    <td>Rezervuotas</td>
+    <td>Kaip R1 (Visada "0")</td>
+  </tr>
+
+  <tr>
+    <td>0</td>
+    <td>Rezervuotas</td>
+    <td>Visada "0"</td>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
 
 <h2 id="links">Nuorodos</h2>
 * http://www.linuxforturkey.com/mp4_project/mp4_project_c2.php
