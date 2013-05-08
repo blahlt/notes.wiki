@@ -197,8 +197,6 @@ Trumpai tariant yra trys žingsniai:
 [TODO]
 
 <h2 id="crclinks">Nuorodos</h2>
-http://www.maximintegrated.com/app-notes/index.mvp/id/3969
-
-https://marcel.wanda.ch/Tutorial/CRC/CyclicRedundancyCheck
-
-http://www.ross.net/crc/download/crc_v3.txt
+* http://www.maximintegrated.com/app-notes/index.mvp/id/3969
+* https://marcel.wanda.ch/Tutorial/CRC/CyclicRedundancyCheck
+* http://www.ross.net/crc/download/crc_v3.txt
