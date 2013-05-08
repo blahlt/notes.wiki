@@ -131,38 +131,38 @@ R2 formato atsakymas užima 2 baitus (16 bitų).
   </tr>
   <tr>
     <td>7</td>
-    <td></td>
+    <td>(angl. Out of range)</td>
     <td></td>
   </tr>
   <tr>
     <td>6</td>
-    <td></td>
-    <td></td>
+    <td>(angl. Erase param)</td>
+    <td>An invalid selection, sectors or groups, for erase</td>
   </tr>
   <tr>
     <td>5</td>
-    <td></td>
-    <td></td>
+    <td>(angl. Write protect violation)</td>
+    <td>The command tried to write a write protected block</td>
   </tr>
   <tr>
     <td>4</td>
-    <td></td>
-    <td></td>
+    <td>(angl. Card ECC failed)</td>
+    <td>Card internal ECC was applied but failed to correct the data</td>
   </tr>
   <tr>
     <td>3</td>
-    <td></td>
-    <td></td>
+    <td>(angl. CC error)</td>
+    <td>Internal card controller error</td>
   </tr>
   <tr>
     <td>2</td>
-    <td></td>
-    <td></td>
+    <td>(angl. Error)</td>
+    <td>A general or an unknown error occurred during the operation</td>
   </tr>
   <tr>
     <td>1</td>
-    <td></td>
-    <td></td>
+    <td>(angl. Write protect erase skip)</td>
+    <td>Only partial address space was erased due to existing WP blocks</td>
   </tr>
   <tr>
     <td>0</td>
