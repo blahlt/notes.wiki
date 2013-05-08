@@ -20,37 +20,12 @@ R1 formato atsakymą sudaro 1 baitą (8 bitus):
   <tr>
     <th>Bito numeris</th>
     <th>Pavadinimas</th>
-    <th>Aprašymas<th>
+    <th>Aprašymas</th>
   </tr>
   <tr>
-    <td>0</td>
-    <td>Budėjimo režimas (angl. In idle state)</td>
-    <td>Kortelė yra budėjimo rėžime ir vyksta inicializacija</td>
-  </tr>
-  <tr>
-    <td>1</td>
-    <td> (angl. Erase reset)</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>2</td>
-    <td>Negalima komanda (angl. Illegal command)</td>
-    <td>Buvo perduoda negalima komanda</td>
-  </tr>
-  <tr>
-    <td>3</td>
-    <td>CRC perdavimo klaida (angl. Communication CRC error)</td>
-    <td>Nepavyko paskutinės komandos CRC tikrinimas</td>
-  </tr>
-  <tr>
-    <td>4</td>
-    <td>Sekos trynimo klaida (angl. Erase sequence error)</td>
-    <td>Įvyko klaida trinant seką</td>
-  </tr>
-  <tr>
-    <td>5</td>
-    <td>Adreso klaida (angl. Address error)</td>
-    <td>Komandoje panaudotas adresas, kuris neatitinka bloko dydžio</td>
+    <td>7</td>
+    <td>Rezervuotas</td>
+    <td>Visada "0"</td>
   </tr>
   <tr>
     <td>6</td>
@@ -58,9 +33,34 @@ R1 formato atsakymą sudaro 1 baitą (8 bitus):
     <td>Komandos argumentas (pvz. adresas, bloko dydis) viršija galimas reikšmes</td>
   </tr>
   <tr>
-    <td>7</td>
-    <td>Rezervuotas</td>
-    <td>Visada "0"</td>
+    <td>5</td>
+    <td>Adreso klaida (angl. Address error)</td>
+    <td>Komandoje panaudotas adresas, kuris neatitinka bloko dydžio</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>Sekos trynimo klaida (angl. Erase sequence error)</td>
+    <td>Įvyko klaida trinant seką</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>CRC perdavimo klaida (angl. Communication CRC error)</td>
+    <td>Nepavyko paskutinės komandos CRC tikrinimas</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>Negalima komanda (angl. Illegal command)</td>
+    <td>Buvo perduoda negalima komanda</td>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td> (angl. Erase reset)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>0</td>
+    <td>Budėjimo režimas (angl. In idle state)</td>
+    <td>Kortelė yra budėjimo rėžime ir vyksta inicializacija</td>
   </tr>
 </table>
 
@@ -87,31 +87,16 @@ R2 formato atsakymas užima 2 baitus (16 bitų).
   <tr>
     <th>Bito numeris</th>
     <th>Pavadinimas</th>
-    <th>Aprašymas<th>
+    <th>Aprašymas</th>
   </tr>
   <tr>
-    <td>8 (0)</td>
-    <td>Budėjimo režimas (angl. In idle state)</td>
-    <td>Kaip R1</td>
+    <td>15 (7)</td>
+    <td>Rezervuotas</td>
+    <td>Kaip R1 (Visada "0")</td>
   </tr>
   <tr>
-    <td>9 (1)</td>
-    <td> (angl. Erase reset)</td>
-    <td>Kaip R1</td>
-  </tr>
-  <tr>
-    <td>10 (2)</td>
-    <td>Negalima komanda (angl. Illegal command)</td>
-    <td>Kaip R1</td>
-  </tr>
-  <tr>
-    <td>11 (3)</td>
-    <td>CRC perdavimo klaida (angl. Communication CRC error)</td>
-    <td>Kaip R1</td>
-  </tr>
-  <tr>
-    <td>12 (4)</td>
-    <td>Sekos trynimo klaida (angl. Erase sequence error)</td>
+    <td>14 (6)</td>
+    <td>Parametrų klaida (angl. Parameter error)</td>
     <td>Kaip R1</td>
   </tr>
   <tr>
@@ -120,43 +105,32 @@ R2 formato atsakymas užima 2 baitus (16 bitų).
     <td>Kaip R1</td>
   </tr>
   <tr>
-    <td>14 (6)</td>
-    <td>Parametrų klaida (angl. Parameter error)</td>
+    <td>12 (4)</td>
+    <td>Sekos trynimo klaida (angl. Erase sequence error)</td>
     <td>Kaip R1</td>
   </tr>
   <tr>
-    <td>(15) 7</td>
-    <td>Rezervuotas</td>
-    <td>Kaip R1 (Visada "0")</td>
-  </tr>
-
-  <tr>
-    <td>0</td>
-    <td>Rezervuotas</td>
-    <td>Visada "0"</td>
+    <td>11 (3)</td>
+    <td>CRC perdavimo klaida (angl. Communication CRC error)</td>
+    <td>Kaip R1</td>
   </tr>
   <tr>
-    <td>1</td>
-    <td></td>
-    <td></td>
+    <td>10 (2)</td>
+    <td>Negalima komanda (angl. Illegal command)</td>
+    <td>Kaip R1</td>
   </tr>
   <tr>
-    <td>2</td>
-    <td></td>
-    <td></td>
+    <td>9 (1)</td>
+    <td> (angl. Erase reset)</td>
+    <td>Kaip R1</td>
   </tr>
   <tr>
-    <td>3</td>
-    <td></td>
-    <td></td>
+    <td>8 (0)</td>
+    <td>Budėjimo režimas (angl. In idle state)</td>
+    <td>Kaip R1</td>
   </tr>
   <tr>
-    <td>4</td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>5</td>
+    <td>7</td>
     <td></td>
     <td></td>
   </tr>
@@ -166,9 +140,34 @@ R2 formato atsakymas užima 2 baitus (16 bitų).
     <td></td>
   </tr>
   <tr>
-    <td>7</td>
+    <td>5</td>
     <td></td>
     <td></td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>0</td>
+    <td>Rezervuotas</td>
+    <td>Visada "0"</td>
   </tr>
 </table>
 
