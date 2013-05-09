@@ -171,5 +171,12 @@ R2 formato atsakymas užima 2 baitus (16 bitų).
   </tr>
 </table>
 
+<h2 id="sdinit">Inicializacija</h2>
+
+* Kortelės pasirinkimo (chip select) signalas turi būti "1" (/CS yra invertuotas). Paleidžiam _minimum_ 74 "apšildymo" impulsus į kortelę (reikalinga, kad užsipildytų vidiniai kortelės registrai). Dažniausiai yra siunčiama 10 kartų 0xFF reikšmė (viso gaunasi 80 impulsų).
+* Aktyvuojam kortelė į /CS paduodami "0" (aktyvuotas).
+* Siunčiam kortelei CMD0 komandą (įskaitant argumentą, CRC, pradžios ir pabaigos bitus): 0x40 0x00 0x00 0x00 0x00 0x95.
+* Siunčiam du baitus "tuščių" duomenų (du kartus po 0x00), kad gautume atsakymą.
+
 <h2 id="links">Nuorodos</h2>
 * http://www.linuxforturkey.com/mp4_project/mp4_project_c2.php
