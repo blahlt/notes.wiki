@@ -181,3 +181,4 @@ R2 formato atsakymas užima 2 baitus (16 bitų).
 <h2 id="links">Nuorodos</h2>
 * http://www.linuxforturkey.com/mp4_project/mp4_project_c2.php
 * http://pwc.theclarkwebsite.com/sdcard.php
+* http://bikealive.nl/sd-v2-initialization.html
