@@ -182,3 +182,5 @@ R2 formato atsakymas užima 2 baitus (16 bitų).
 * http://www.linuxforturkey.com/mp4_project/mp4_project_c2.php
 * http://pwc.theclarkwebsite.com/sdcard.php
 * http://bikealive.nl/sd-v2-initialization.html
+* http://www.dharmanitech.com/2009/01/sd-card-interfacing-with-atmega8-fat32.html
+* https://www.sdcard.org/downloads/pls/simplified_specs/part1_410.pdf
