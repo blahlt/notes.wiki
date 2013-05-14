@@ -27,7 +27,7 @@
 
 <h2 id="bootsector">Įkrovos sektoriaus (Boot block arba Boot sector) struktūra/pavyzdys</h2>
 
-> Pastaba: Nemaišyti su MBR (Master Boot Record), kuris yra panašus ir yra pačioje disko pradžioje. MBR sudaro įkrovos instrukcijos, particijų lentelė ir parašas (0x55 0xAA)
+> Pastaba: Nemaišyti su MBR (Master Boot Record), kuris yra panašus ir yra pačioje disko pradžioje. MBR sudaro įkrovos instrukcijos, particijų lentelė ir parašas (0x55 0xAA). [Plačiau](http://technet.microsoft.com/en-us/library/cc976786.aspx)
 
 <table>
   <tr>
