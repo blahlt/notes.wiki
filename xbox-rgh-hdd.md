@@ -13,4 +13,10 @@ www.ridgecrop.demon.co.uk/download/fat32format.zip arba GUI versija http://www.r
 
 ZAIDIMU IKELIMAS
 
+1. prijungiam lan kabeli (neversta - B tipo)
+
 ....
+
+NUORODOS
+
+http://www.xpgamesaves.com/topic/30575-how-to-ftp-via-lan-directly-to-jtagrgh/
