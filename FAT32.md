@@ -610,3 +610,4 @@ Ilgi (daugiau nei 8 simboliai failo pavadinimui ir/ar daugiau nei 3 simboliai fa
 * http://web.archive.org/web/20090105222122/http://www.teleport.com/~brainy/fat32.htm
 * http://web.archive.org/web/20080830051327/http://www.teleport.com/~brainy/diskaccess.htm
 * http://www.embedded-code.com/manuals/secure-digital-card-driver/category/layout-of-a-mmc-or-sd-card-with-fat
+* http://codeandlife.com/2012/04/25/simple-fat-and-sd-tutorial-part-3/
