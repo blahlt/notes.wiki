@@ -24,17 +24,77 @@
 
 Jei Arduino veikia ant aukšto porto numerio, pvz. COM15 reikia jį pakeisti žemesniu:
 
-1. Einam į Device Manager
+<img src="https://raw.github.com/blahlt/notes/master/arduino%20isp/img/201308262220%20port1.jpg" />
 
-2. Prie Ports (COM & LPT) susirandam Arduino UNO R3 (COM15)
+Einam į Device Manager 
 
-3. Spaudžiam dešinį pelės klavišą ir einam į Properties
+Prie Ports (COM & LPT) susirandam Arduino UNO R3 (COM15)
 
-4. Einam į Port Settings skiltį ir spaudžiam Advanced...
+Spaudžiam dešinį pelės klavišą ir einam į Properties
 
-5. Pakeičiam COM Port Number į norimą laisvą reikšmę, pvz. COM2 ir spaudžiam OK. Likusiame lange taip pat spaudžiam OK ir turėtų matytis naujai nustatytas portas
+<img src="https://raw.github.com/blahlt/notes/master/arduino%20isp/img/201308262220%20port2.jpg" />
+
+Einam į Port Settings skiltį ir spaudžiam Advanced...
+
+<img src="https://raw.github.com/blahlt/notes/master/arduino%20isp/img/201308262220%20port3.jpg" />
+
+<img src="https://raw.github.com/blahlt/notes/master/arduino%20isp/img/201308262220%20port4.jpg" />
+
+Pakeičiam COM Port Number į norimą laisvą reikšmę, pvz. COM2 ir spaudžiam OK
+
+<img src="https://raw.github.com/blahlt/notes/master/arduino%20isp/img/201308262220%20port5.jpg" />
+
+Likusiame lange taip pat spaudžiam OK
+
+<img src="https://raw.github.com/blahlt/notes/master/arduino%20isp/img/201308262220%20port6.jpg" />
+
+ir turėtų matytis naujai nustatytas portas
+
+<img src="https://raw.github.com/blahlt/notes/master/arduino%20isp/img/201308262220%20port7.jpg" />
 
 <h2 id="schema-atmega16">Schema su Atmega16</h2>
+
+Atmega16 <a target="_blank" href="https://raw.github.com/blahlt/notes/master/arduino%20isp/img/201308262252%20atmega16.jpg">►</a>
+
+* Tarp Arduino UNO R3 GND ir RESET turi būti 10uF kondensatorius
+<table>
+  <tr>
+    <th>Atmega16 pin'as</th>
+    <th>Atmega16 pin'o numeris</th>
+    <th>Arduino pin'as</th>
+  </tr>
+  <tr>
+    <td>MOSI (PB5)</td>
+    <td>6</td>
+    <td>11</td>
+  </tr>
+  <tr>
+    <td>MISO (PB6)</td>
+    <td>7</td>
+    <td>12</td>
+  </tr>
+  <tr>
+    <td>SCK (PB7)</td>
+    <td>8</td>
+    <td>13</td>
+  </tr>
+  <tr>
+    <td>/RESET</td>
+    <td>9</td>
+    <td>10</td>
+  </tr>
+  <tr>
+    <td>VCC</td>
+    <td>10</td>
+    <td>5V</td>
+  </tr>
+  <tr>
+    <td>GND</td>
+    <td>11</td>
+    <td>GND</td>
+  </tr>
+</table>
+
 
 [TODO]
 
@@ -46,6 +106,8 @@ Main skiltyje
 * MCU nustatom programuojamo čipo pavadinimą (šiuo atveju ATMEGA16)
 * Port nustatom Arduino portą (šiuo atveju COM2)
 * Boud rate nustatom 19200 (su kitomis reikšmėmis kažkodėl nepavyko paleisti)
+
+<img src="https://raw.github.com/blahlt/notes/master/arduino%20isp/img/201308262218%20avrdudess.jpg" />
 
 <h2 id="avrdudes">avrdude</h2>
 
