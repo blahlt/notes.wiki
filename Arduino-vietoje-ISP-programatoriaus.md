@@ -95,8 +95,7 @@ Atmega16 <a target="_blank" href="https://raw.github.com/blahlt/notes/master/ard
   </tr>
 </table>
 
-
-[TODO]
+<img src="https://raw.github.com/blahlt/notes/master/arduino%20isp/img/201309122029%20scheme.jpg" />
 
 <h2 id="avrdudess">AVRDUDESS</h2>
 
