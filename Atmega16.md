@@ -1,7 +1,9 @@
-PORTA - veikia tik kai i AVCC paduota +5V
+Atmega16 <a target="_blank" href="https://raw.github.com/blahlt/notes/master/arduino%20isp/img/201308262252%20atmega16.jpg">►</a>
 
-PORTB - veikia tik kai i AVCC paduota +5V (jei nepaduota +5V veikia tik PB1 ir PB2)
+PORTA - veikia tik kai į AVCC paduota +5V
 
-PORTC - veikia tik kai isjungtas JTAG (su gamykliniais nustatymais JTAG buna ijungtas)
+PORTB - veikia tik kai į AVCC paduota +5V (jei nepaduota +5V veikia tik PB1 ir PB2)
 
-PORTD - veikia visada (su gamykliniais nustatymais
+PORTC - veikia tik kai išjungtas JTAG (su gamykliniais nustatymais JTAG buna įjungtas)
+
+PORTD - veikia visada (su gamykliniais nustatymais)
