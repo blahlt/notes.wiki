@@ -1,4 +1,4 @@
-Atmega16 <a target="_blank" href="https://raw.github.com/blahlt/notes/master/arduino%20isp/img/201308262252%20atmega16.jpg">►</a>
+<img src="https://raw.github.com/blahlt/notes/master/arduino%20isp/img/201308262252%20atmega16.jpg" />
 
 PORTA - veikia tik kai į AVCC paduota +5V
 
