@@ -21,7 +21,7 @@ Nurodom programotoriaus portą **Makefile->Port->...** (pvz.: com2) tą kurį na
 
 Įjungiam rankinį redagavimą **Makefile->Enable Editing of Makefile**
 
-Įrašom teisingą **F_CPU** reikšmę (pvz.: F_CPU = 1000000)
+Įrašom teisingą **F_CPU** reikšmę (pvz.: F_CPU = 1000000 - gamyklinškai nustatytas atmega8, atmega16 dažnis su vidiniu RC oscilatoriumi)
 
 _! Kai atsiras naujų .c failų, juos reikia aprašyti eilutėje "**SRC = $(TARGET).c**" atskiriant vieną nuo kito tarpu (pvz.: SRC = $(TARGET).c library.c)_
 
