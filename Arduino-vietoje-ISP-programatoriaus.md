@@ -59,38 +59,45 @@ Atmega16 <a target="_blank" href="https://raw.github.com/blahlt/notes/master/ard
 * Tarp Arduino UNO R3 GND ir RESET turi būti 10uF kondensatorius
 <table>
   <tr>
+    <th></th>
     <th>Atmega16 pin'as</th>
-    <th>Atmega16 pin'o numeris</th>
+    <th>Atmega8 pin'as</th>
     <th>Arduino pin'as</th>
   </tr>
   <tr>
-    <td>MOSI (PB5)</td>
-    <td>6</td>
+    <td>MOSI</td>
+    <td>6 (PB5)</td>
+    <td>17 (PB3)</td>
     <td>11</td>
   </tr>
   <tr>
-    <td>MISO (PB6)</td>
-    <td>7</td>
+    <td>MISO</td>
+    <td>7 (PB6)</td>
+    <td>18 (PB4)</td>
     <td>12</td>
   </tr>
   <tr>
-    <td>SCK (PB7)</td>
-    <td>8</td>
+    <td>SCK</td>
+    <td>8 (PB7)</td>
+    <td>19 (PB5)</td>
     <td>13</td>
   </tr>
   <tr>
     <td>/RESET</td>
     <td>9</td>
+    <td>1 (PC6)</td>
     <td>10</td>
   </tr>
   <tr>
     <td>VCC</td>
     <td>10</td>
+    <td>7</td>
     <td>5V</td>
   </tr>
   <tr>
     <td>GND</td>
     <td>11</td>
+    <td>8</td>
     <td>GND</td>
   </tr>
 </table>
