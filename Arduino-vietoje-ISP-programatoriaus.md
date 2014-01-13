@@ -1,7 +1,7 @@
 <h2 id="index">Turinys</h2>
 * [Arduino paruošimas](#prepare)
 * [Porto keitimas](#port)
-* [Schema su Atmega16](#schema)
+* [Schema](#schema)
 * [AVRDUDESS](#avrdudess)
 * [avrdude](#avrdude)
 * [Nuorodos](#links)
