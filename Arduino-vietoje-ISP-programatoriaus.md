@@ -1,7 +1,7 @@
 <h2 id="index">Turinys</h2>
 * [Arduino paruošimas](#prepare)
 * [Porto keitimas](#port)
-* [Schema su Atmega16](#schema-atmega16)
+* [Schema su Atmega16](#schema)
 * [AVRDUDESS](#avrdudess)
 * [avrdude](#avrdude)
 * [Nuorodos](#links)
@@ -52,9 +52,7 @@ ir turėtų matytis naujai nustatytas portas
 
 <img src="https://raw.github.com/blahlt/notes/master/arduino%20isp/img/201308262220%20port7.jpg" />
 
-<h2 id="schema-atmega16">Schema su Atmega16</h2>
-
-Atmega16 <a target="_blank" href="https://raw.github.com/blahlt/notes/master/arduino%20isp/img/201308262252%20atmega16.jpg">►</a>
+<h2 id="schema">Schema</h2>
 
 * Tarp Arduino UNO R3 GND ir RESET turi būti 10uF kondensatorius
 <table>
@@ -101,6 +99,12 @@ Atmega16 <a target="_blank" href="https://raw.github.com/blahlt/notes/master/ard
     <td>GND</td>
   </tr>
 </table>
+
+Atmega8 <a target="_blank" href="https://raw.github.com/blahlt/notes/master/arduino%20isp/img/201401131830%20atmega8.jpg">►</a>
+
+[TODO]
+
+Atmega16 <a target="_blank" href="https://raw.github.com/blahlt/notes/master/arduino%20isp/img/201308262252%20atmega16.jpg">►</a>
 
 <img src="https://raw.github.com/blahlt/notes/master/arduino%20isp/img/201309122029%20scheme.jpg" />
 
