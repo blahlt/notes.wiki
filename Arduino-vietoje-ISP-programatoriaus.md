@@ -56,7 +56,7 @@ ir turėtų matytis naujai nustatytas portas
 
 * Tarp Arduino UNO R3 GND ir RESET turi būti 10uF kondensatorius
 
-Atmega8 <a target="_blank" href="https://raw.github.com/blahlt/notes/master/arduino%20isp/img/201401131830%20atmega8.jpg">►</a>
+#### Atmega8 <a target="_blank" href="https://raw.github.com/blahlt/notes/master/arduino%20isp/img/201401131830%20atmega8.jpg">►</a>
 
 [TODO]
 
@@ -98,7 +98,7 @@ Atmega8 <a target="_blank" href="https://raw.github.com/blahlt/notes/master/ardu
   </tr>
 </table>
 
-Atmega16 <a target="_blank" href="https://raw.github.com/blahlt/notes/master/arduino%20isp/img/201308262252%20atmega16.jpg">►</a>
+#### Atmega16 <a target="_blank" href="https://raw.github.com/blahlt/notes/master/arduino%20isp/img/201308262252%20atmega16.jpg">►</a>
 
 <img src="https://raw.github.com/blahlt/notes/master/arduino%20isp/img/201309122029%20scheme.jpg" />
 
