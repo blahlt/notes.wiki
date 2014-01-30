@@ -55,58 +55,90 @@ ir turėtų matytis naujai nustatytas portas
 <h2 id="schema">Schema</h2>
 
 * Tarp Arduino UNO R3 GND ir RESET turi būti 10uF kondensatorius
-<table>
-  <tr>
-    <th></th>
-    <th>Atmega16 pin'as</th>
-    <th>Atmega8 pin'as</th>
-    <th>Arduino pin'as</th>
-  </tr>
-  <tr>
-    <td>MOSI</td>
-    <td>6 (PB5)</td>
-    <td>17 (PB3)</td>
-    <td>11</td>
-  </tr>
-  <tr>
-    <td>MISO</td>
-    <td>7 (PB6)</td>
-    <td>18 (PB4)</td>
-    <td>12</td>
-  </tr>
-  <tr>
-    <td>SCK</td>
-    <td>8 (PB7)</td>
-    <td>19 (PB5)</td>
-    <td>13</td>
-  </tr>
-  <tr>
-    <td>/RESET</td>
-    <td>9</td>
-    <td>1 (PC6)</td>
-    <td>10</td>
-  </tr>
-  <tr>
-    <td>VCC</td>
-    <td>10</td>
-    <td>7</td>
-    <td>5V</td>
-  </tr>
-  <tr>
-    <td>GND</td>
-    <td>11</td>
-    <td>8</td>
-    <td>GND</td>
-  </tr>
-</table>
 
 Atmega8 <a target="_blank" href="https://raw.github.com/blahlt/notes/master/arduino%20isp/img/201401131830%20atmega8.jpg">►</a>
 
 [TODO]
 
+<table>
+  <tr>
+    <th></th>
+    <th>Atmega8 pin'as</th>
+    <th>Arduino pin'as</th>
+  </tr>
+  <tr>
+    <td>MOSI</td>
+    <td>17 (PB3)</td>
+    <td>11</td>
+  </tr>
+  <tr>
+    <td>MISO</td>
+    <td>18 (PB4)</td>
+    <td>12</td>
+  </tr>
+  <tr>
+    <td>SCK</td>
+    <td>19 (PB5)</td>
+    <td>13</td>
+  </tr>
+  <tr>
+    <td>/RESET</td>
+    <td>1 (PC6)</td>
+    <td>10</td>
+  </tr>
+  <tr>
+    <td>VCC</td>
+    <td>7</td>
+    <td>5V</td>
+  </tr>
+  <tr>
+    <td>GND</td>
+    <td>8</td>
+    <td>GND</td>
+  </tr>
+</table>
+
 Atmega16 <a target="_blank" href="https://raw.github.com/blahlt/notes/master/arduino%20isp/img/201308262252%20atmega16.jpg">►</a>
 
 <img src="https://raw.github.com/blahlt/notes/master/arduino%20isp/img/201309122029%20scheme.jpg" />
+
+<table>
+  <tr>
+    <th></th>
+    <th>Atmega16 pin'as</th>
+    <th>Arduino pin'as</th>
+  </tr>
+  <tr>
+    <td>MOSI</td>
+    <td>6 (PB5)</td>
+    <td>11</td>
+  </tr>
+  <tr>
+    <td>MISO</td>
+    <td>7 (PB6)</td>
+    <td>12</td>
+  </tr>
+  <tr>
+    <td>SCK</td>
+    <td>8 (PB7)</td>
+    <td>13</td>
+  </tr>
+  <tr>
+    <td>/RESET</td>
+    <td>9</td>
+    <td>10</td>
+  </tr>
+  <tr>
+    <td>VCC</td>
+    <td>10</td>
+    <td>5V</td>
+  </tr>
+  <tr>
+    <td>GND</td>
+    <td>11</td>
+    <td>GND</td>
+  </tr>
+</table>
 
 <h2 id="avrdudess">AVRDUDESS</h2>
 
