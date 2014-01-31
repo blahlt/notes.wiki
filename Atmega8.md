@@ -1,3 +1,5 @@
+<img src="https://raw.github.com/blahlt/notes/master/arduino%20isp/img/201401131830%20atmega8.jpg" />
+
 Gamykliniai saugiklių nustatymai (angl. fuse settings): lfuse: 0xe1, hfuse: 0xd9
 
 Kad veiktų su 16MHz kristalu (angl. crystal) reikia nustatyti: lfuse: 0xff, hfuse: 0xc9
