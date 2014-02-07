@@ -15,3 +15,5 @@
 8. LogicSniffer spaudžiame "Start capturing data from the logic analyser"
 
 9. "OLS Capture settings" lange parenkam "Analyzer port" tą kuriuo veikia Stellaris Launchpad, "Device Type" nustatom "SLLogicLogger (Stellaris Launchpad)" ir jei paspaudus "Show Device metadata" randa įrenginį, spaudžiam Capture (Acquisition skiltyje dar galima nustatyti "Sampling Rate", o jei kuris nors parametras nekeičiamas tai viską galima pasikeisti ols.profile-SLLogicLogger.cfg faile)
+
+**Duomenų rinkimas prasideda kai įvyksta pasikeitimas bet kuriame PORTB[0..7] įvade. PB0 ir PB1 yra apriboti iki 3.6V visi kiti PORTB įvadai suderinami su 5V.**
