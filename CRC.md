@@ -62,7 +62,7 @@ Dviejų skaičių sudėtis "CRC aritmetikoje" yra lygiai tokia pat kaip paprasta
 0+0=0
 0+1=1
 1+0=1
-1+1=0 (bet ne 10<sub>2</sub>, nes 10<sub>2</sub> mod 2<sub>10</sub> = 0)
+1+1=0 (bet ne 10<sub>2</sub> = 2<sub>10</sub>, nes 2<sub>10</sub> mod 2<sub>10</sub> = 0)
 </pre>
 
 Pavyzdžiui:
@@ -141,7 +141,7 @@ Dalyba:
 <h2 id="crccalculate">CRC skaičiavimas</h2>
 CRC skaičiavimas yra ne kas kita kaip "CRC aritmetikos" dalyba. Prieš atliekant skaičiavimus yra pasirenkamas daliklis - norimo pločio (aukščiausio 1 bito pozicija. CRC-16 plotis yra 16, CRC-32 - 32 ir t.t.) polinomas.
 
-Tarkim, kad turim duomenis sudarytus is 1101011011 bitų sekos ir norim apskaičiuoti CRC-4 pagal x<sup>4</sup>+x+1 polinomą (atitinka 10011 bitų seką, o plotis yra 4). Prie duomenų sekos yra pridedama polinomo pločio skaičiaus nulinių bitų ("1101011011" + "0000" = "11010110110000") ir atlikama dalyba tarp naujai gautos sekos ir atitinkamos polinomo bitų sekos:
+Tarkim, kad turim duomenis sudarytus is 1101011011 bitų sekos ir norim apskaičiuoti CRC-4 pagal x<sup>4</sup>+x+1 polinomą (atitinka 10011 bitų seką, o plotis yra 4). Prie duomenų sekos yra pridedama polinomo pločio skaičiaus "nulinių" bitų ("1101011011" + "0000" = "11010110110000") ir atlikama dalyba tarp naujai gautos sekos ir atitinkamos polinomo bitų sekos:
 
 <pre>
            1100001010
@@ -173,16 +173,13 @@ Tarkim, kad turim duomenis sudarytus is 1101011011 bitų sekos ir norim apskaič
                10100.
                10011.
                =====.
-                01110
-                00000
-                =====
-                 1110 - liekana (CRC kontrolinė suma)
+                01110 = 1110 - liekana (CRC kontrolinė suma)
 </pre>
 
 Trumpai tariant yra trys žingsniai:
- * Pasirenkamas W pločio polinomas G
- * Duomenys papildomi W skaičiumi nulinių bitų ir gauname naujus duomenis M'
- * Atliekę dalybą M' iš G gaunam liekaną, kuri ir yra kontrolinė suma
+ * Pasirenkamas W pločio (pavyzdyje - 4) polinomas G (pavyzdyje - x<sup>4</sup>+x+1)
+ * Duomenys papildomi W pločio skaičiumi "nulinių" bitų (pavyzdyje - 0000) ir gauname naujus duomenis M' (pavyzdyje - 11010110110000)
+ * Atliekę dalybą M' (pavyzdyje - 11010110110000) iš G (pavyzdyje - 10011) gaunam liekaną (pavyzdyje - 1110), kuri ir yra kontrolinė suma
 
 <h2 id="crcsimplealgorithm">Paprasta CRC algoritmo implementacija</h2>
 
