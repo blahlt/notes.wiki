@@ -58,7 +58,7 @@ ir turėtų matytis naujai nustatytas portas
 
 #### Atmega8 <a target="_blank" href="https://raw.github.com/blahlt/notes/master/arduino%20isp/img/201401131830%20atmega8.jpg">►</a>
 
-[TODO]
+<img src="https://raw.github.com/blahlt/notes/master/arduino%20isp/img/201405122148%20scheme.jpg" />
 
 <table>
   <tr>
