@@ -1,0 +1,6 @@
+1. install apache_2.2.6-win32-x86-no_ssl.msi
+2. install php-5.2.4-win32-installer.msi
+3. i httpd.conf irasyt AddType application/x-httpd-php .php
+4. install mysql-5.0.45-win32.zip
+
+pastaba: jei neveikia, gali pjautis apache (80) ir skype (80) portas
