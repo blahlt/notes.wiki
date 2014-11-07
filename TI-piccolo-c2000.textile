@@ -1,0 +1,5 @@
+http://processors.wiki.ti.com/index.php/C2000_LaunchPad:_Project_0
+
+The C2000 LaunchPad comes ready to run an Internal Temperature Measurement demo.  To run this demo you need to complete the following steps:
+    Download and install CCS v5 (http://processors.wiki.ti.com/index.php/Download_CCS)
+    Download and install controlSUITE (http://www.ti.com/tool/controlsuite)
