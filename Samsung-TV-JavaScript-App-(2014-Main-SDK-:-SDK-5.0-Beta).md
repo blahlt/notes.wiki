@@ -1,4 +1,4 @@
-0. Kolkas geriau naudoti [2013 Main SDK : SDK 4.5](https://github.com/blahlt/notes/wiki/Samsung-TV-JavaScript-App-%282013-Main-SDK-:-SDK-4.5%29)
+0. Geriau naudoti [2014 Main SDK : SDK 5.1](https://github.com/blahlt/notes/wiki/Samsung-TV-JavaScript-App-%282014-Main-SDK-:-SDK-5.1%29)
 1. Iš www.samsungdforum.com parsisiunciam "SDK IDE Download for Windows 64bit" (sec_tv_sdk_ide_5_0b_win64.zip) arba atinkamai pagal naudojamą operacinę sistemą.
 2. Išskleidžiam į "C:\Program Files\sec_tv_sdk_ide_5_0b_win64" ir bandom paleist
 	2a. Gaunam klaidą:
