@@ -1,0 +1,89 @@
+*PCB (lygintuvas, druskos rūgštis, vandenilio peroksidas)*
+
+1. Su EAGLE padarom schemą
+
+2. Atspausdiname schemą ant paprasto popieriaus (geriausia kelias kopijas, kad sugadinus iškarto būtų galima pakartoti)
+
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/01.JPG" />
+
+3. Paimam plokštę ir nuvalom nagų lako valikliu
+
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/02.JPG" />
+
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/03.JPG" />
+
+4. Švelniai pašveičiame plokštę puodų šveistuku
+
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/04.JPG" />
+
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/05.JPG" />
+
+5. Uždedame popierių su schema ant plokštės ir lyginame įkaitintu lygintuvu
+
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/06.JPG" />
+
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/07.JPG" />
+
+6. Jei reikia apkerpame popierių
+
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/08.JPG" />
+
+7. Merkiame plokštę į šiltą vandelį. Palaukiame kol popierius atmirks (galima pajudinti, kad procesas paspartėtų) ir bandome švelniai trinant pirštais nutrinti popierių. Dantų šepetėliu švelniai galima pašalinti popierių iš tarpelių (jei schema persikėlė blogai - nuvalom schemą su nagų lako valikliu ir bandom dar kartą)
+
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/09.JPG" />
+
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/10.JPG" />
+
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/11.JPG" />
+
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/12.JPG" />
+
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/13.JPG" />
+
+8. Išpjauname plokštę
+
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/14.JPG" />
+
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/15.JPG" />
+
+9. Padarome tirpalą (proporcijos matuojamos "iš akies"): 2 dalys vandelinio peroksido ir 1 dalis druskos rūgšties
+
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/16.JPG" />
+
+10. Dedame plokštę į tirpalą ir judiname kol dings varis nuo neapsaugotų zonų
+
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/17.JPG" />
+
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/18.JPG" />
+
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/19.JPG" />
+
+11. Dedam plokštę į vandens ir sodos tirpalą ir pajudinam kol nebeburbuliuos
+
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/20.JPG" />
+
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/21.JPG" />
+
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/22.JPG" />
+
+12. Išimam plokštę, nuplaunam vandeniu ir nusausinam
+
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/23.JPG" />
+
+13. Sodos ir vandens mišinį sumaišom su vandenilio peroksido ir druskos rūgšties tirpalu kol nebeputos ir taps žydras
+
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/24.JPG" />
+
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/25.JPG" />
+
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/26.JPG" />
+
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/27.JPG" />
+
+14. Nuvalom plokštę su nagų lako valikliu
+
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/28.JPG" />
+
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/29.JPG" />
+
+15. Gręžiam skylutes, lituojam ir naudojam
