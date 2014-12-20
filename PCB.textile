@@ -40,9 +40,13 @@
 
 <img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/13.JPG" />
 
-8. Išpjauname plokštę
+8. Išpjauname plokštę su siaurapjūkliu
 
 <img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/14.JPG" />
+
+arba su ant motoriuko uždėtu diskeliu
+
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/14_2.JPG" />
 
 <img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/15.JPG" />
 
