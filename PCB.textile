@@ -90,4 +90,10 @@ arba su ant motoriuko uždėtu diskeliu
 
 <img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/29.JPG" />
 
-15. Gręžiam skylutes, lituojam ir naudojam
+15. Gręžiam skylutes (kadangi grąžtelis sukdamasis be apkrovos gana stipriai kliba į šonus ir sunku pataikyti ant varinės salelės tai pirma reikia prispausti išjungtą grąžtelį prie salelės ir tik tada jį įjungti)
+
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/30.JPG" />
+
+16. Lituojam ir naudojam
+
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/31.JPG" />
