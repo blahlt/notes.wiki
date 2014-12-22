@@ -47,3 +47,5 @@
 0. [WAMP](https://github.com/blahlt/notes/wiki/wamp)
 
 0. [xbox rgh hdd](https://github.com/blahlt/notes/wiki/xbox-rgh-hdd)
+
+0. [ESP8266 (ESP-03)](https://github.com/blahlt/notes/wiki/ESP8266-%28ESP-03%29)
