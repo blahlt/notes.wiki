@@ -51,3 +51,5 @@
 0. [ESP8266 (ESP-03)](https://github.com/blahlt/notes/wiki/ESP8266-%28ESP-03%29)
 
 0. [STM32F103C8T6](https://github.com/blahlt/notes/wiki/STM32F103C8T6)
+
+0. [Raspberry Pi 2](https://github.com/blahlt/notes/wiki/Raspberry-Pi-2)
