@@ -28,4 +28,5 @@
   0. [STM32F103C8T6 (1. Bendra informacija)](https://github.com/blahlt/notes/wiki/STM32F103C8T6-%281.-Bendra-informacija%29)
   0. [STM32F103C8T6 (2. Aplinkos paruošimas)](https://github.com/blahlt/notes/wiki/STM32F103C8T6-%282.-Aplinkos-paruo%C5%A1imas%29)
   0. [STM32F103C8T6 (3. Bendrosios paskirties įvestis ir išvestis (angl. General purpose input output (GPIO)))](https://github.com/blahlt/notes/wiki/STM32F103C8T6-%283.-Bendrosios-paskirties-%C4%AFvestis-ir-i%C5%A1vestis-%28angl.-General-purpose-input-output-%28GPIO%29%29%29)
+  0. [STM32F103C8T6 (4. Pertrauktys (angl. interrupts))](https://github.com/blahlt/notes/wiki/STM32F103C8T6-%284.-Pertrauktys-%28angl.-interrupts%29%29)
 0. [Raspberry Pi 2](https://github.com/blahlt/notes/wiki/Raspberry-Pi-2)
