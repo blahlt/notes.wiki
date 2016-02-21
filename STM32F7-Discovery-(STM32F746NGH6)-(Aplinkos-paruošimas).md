@@ -18,7 +18,8 @@
 0. Einam į **File**->**New**->**C++ Project**
 	0. Įrašom **Project name**
 	0. **Project type** pasirenkam **Executable**->**Hello World ARM Cortex-M C/C++ Project** ir spaudžiam **Next >**
-	0. Nustatom **Processor core: Cortex-M7**, **Clock (Hz): 8000000**, **Flash size (kB): 1024**, **RAM size (kB): 320** ir spaudžiam **Next >**, **Next >**, **Next >** ir **Finish**
+	0. Nustatom **Processor core: Cortex-M7**, **Clock (Hz): 8000000**, **Flash size (kB): 1024**, **RAM size (kB): 320** ir spaudžiam **Next >**
+	0. **Vendor CMSIS name** įrašom **stm32f7xx** ir spaudžiam **Next >**, **Next >** ir **Finish**
 0. Projekte atsidarome **ldscripts**->**mem.ld** ir pakeičiam eilutę **FLASH (rx) : ORIGIN = 0x00000000, LENGTH = 1024K** į **FLASH (rx) : ORIGIN = 0x08000000, LENGTH = 1024K**
 0. Padarom **Build Project**
 0. Prijungiam **STM32F7 Discovery** prie kompiuterio per USB (USB ST-LINK jungtis)
