@@ -37,3 +37,5 @@
   0. [STM32F103C8T6 (5. USB)](https://github.com/blahlt/notes/wiki/STM32F103C8T6-%285.-USB%29)
 0. [Raspberry Pi 2](https://github.com/blahlt/notes/wiki/Raspberry-Pi-2)
 0. [NRF24L01+](https://github.com/blahlt/notes/wiki/NRF24L01-)
+0. [NRF24L01+](https://github.com/blahlt/notes/wiki/NRF24L01-)
+0. [STM32F7 Discovery (STM32F746NGH6) (Aplinkos paruošimas)](https://github.com/blahlt/notes/wiki/STM32F7-Discovery-%28STM32F746NGH6%29-%28Aplinkos-paruo%C5%A1imas%29)
