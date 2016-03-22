@@ -6,7 +6,7 @@
 0. Iš http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html parsisiunčiam **Java Runtime Environment** (jre-8u74-windows-x64.exe) ir sudiegiam
 0. Iš https://www.eclipse.org/downloads/ parsisiunčiam **Eclipse IDE for C/C++ Developers** (eclipse-cpp-mars-1-win32-x86_64.zip) ir išskleidžiam į **C:\eclipse**
 0. Iš http://gnuwin32.sourceforge.net/packages/make.htm parsisiunčiam **Make for Windows** (make-3.81.exe), sudiegiam ir pridedam prie **PATH**:
-	0. Einam į **Control Panel**->**System and Security**->**System**
+	0. Einam į **Control Panel**->**System and Security**->**System** ir spaudžiam ant **Advanced system settings**
 	0. Einam į **Advanced** skiltį ir spaudžiam **Environment Variables...**
 	0. **System Variables** skiltyje, pažymim **Path** ir spaudžiam **Edit...**
 	0. Pridedam **;C:\Program Files (x86)\GnuWin32\bin** reikšmę ir spaudžiam **OK**, **OK**, **OK**
