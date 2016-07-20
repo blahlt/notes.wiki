@@ -10,7 +10,7 @@
 0. Einam į **C:\stm8flash-master**
 
  ```
-C:\>cd stm8flash-master
+C:\>cd C:\stm8flash-master
  ```
 0. Kompiliuojam
 
