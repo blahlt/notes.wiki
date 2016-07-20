@@ -1,11 +1,11 @@
 <h2>stm8flash kompiliavimas Windows aplinkoje</h2>
 
-0. Iš https://github.com/vdudouyt/stm8flash nuklonuojam arba parsisiunčiam išeities kodus (stm8flash-master.zip) į **C:\stm8flash-master**
-0. Parsiunčiam **MinGW-w64 - for 32 and 64 bit Windows** iš https://sourceforge.net/projects/mingw-w64/ (mingw-w64-install.exe) ir instaliuojam
-0. Parsisiunčiam **libusb** iš https://sourceforge.net/projects/libusb/ (libusb-1.0.20.7z), išpakuojam ir kopijuojam:
+0. Iš https://github.com/vdudouyt/stm8flash nuklonuojam arba parsisiunčiam išeities kodus ([stm8flash-master.zip](https://github.com/blahlt/notes/blob/master/stm8s103f3p6/dwn/stm8flash-master.zip?raw=true)) į **C:\stm8flash-master**
+0. Parsiunčiam **MinGW-w64 - for 32 and 64 bit Windows** iš https://sourceforge.net/projects/mingw-w64/ ([mingw-w64-install.exe](https://github.com/blahlt/notes/blob/master/stm8s103f3p6/dwn/mingw-w64-install.exe?raw=true)) ir sudiegiam (diegiant pasirenkam x64 architektūrą)
+0. Parsisiunčiam **libusb** iš https://sourceforge.net/projects/libusb/ ([libusb-1.0.20.7z](https://github.com/blahlt/notes/blob/master/stm8s103f3p6/dwn/libusb-1.0.20.7z?raw=true)), išpakuojam ir kopijuojam:
   0. **libusb-1.0** direktoriją iš **libusb-1.0.20\include** į **C:\Program Files\mingw-w64\x86_64-6.1.0-posix-seh-rt_v5-rev0\mingw64\x86_64-w64-mingw32\include**
   0. **libusb-1.0.dll.a** failą iš **libusb-1.0.20\MinGW64\dll\** į **C:\Program Files\mingw-w64\x86_64-6.1.0-posix-seh-rt_v5-rev0\mingw64\lib**
-0. Parsiunčiam **UnxUtils** iš https://sourceforge.net/projects/unxutils/ (UnxUtils.zip), išarchyvuojam ir kopijuojam **UnxUtils\usr\local\wbin\uname.exe** į **C:\stm8flash-master**
+0. Parsiunčiam **UnxUtils** iš https://sourceforge.net/projects/unxutils/ ([UnxUtils.zip](https://github.com/blahlt/notes/blob/master/stm8s103f3p6/dwn/UnxUtils.zip?raw=true)), išarchyvuojam ir kopijuojam **UnxUtils\usr\local\wbin\uname.exe** į **C:\stm8flash-master**
 0. Paleidžiam **C:\Program Files\mingw-w64\x86_64-6.1.0-posix-seh-rt_v5-rev0\mingw-w64.bat**
 0. Einam į **C:\stm8flash-master**
 
@@ -44,3 +44,5 @@ Options:
         -v <filename>  Verify data in device against file
 C:\stm8flash-master>
  ```
+
+**Sukompiliuotas [stm8flash.exe](https://github.com/blahlt/notes/blob/master/stm8s103f3p6/dwn/stm8flash.exe?raw=true) ir [libusb-1.0.dll](https://github.com/blahlt/notes/blob/master/stm8s103f3p6/dwn/libusb-1.0.dll?raw=true)**
