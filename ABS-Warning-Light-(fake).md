@@ -1,4 +1,4 @@
-<h1>ABS lamp</h1>
+<h1>ABS Warning Light</h1>
 
 ![](https://raw.github.com/blahlt/notes/master/abs%20lamp/img/abs.jpg)
 
