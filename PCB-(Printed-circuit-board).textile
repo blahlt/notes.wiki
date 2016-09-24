@@ -1,10 +1,15 @@
-*PCB (lygintuvas, druskos rūgštis, vandenilio peroksidas)*
+*PCB (Printed circuit board) (lygintuvas - laminatorius, druskos rūgštis, vandenilio peroksidas)*
 
-1. Su EAGLE padarom schemą
+1. Su EAGLE, Proteus ar pan. nubraižome schemą
 
-2. Atspausdiname schemą ant paprasto popieriaus (geriausia kelias kopijas, kad sugadinus iškarto būtų galima pakartoti)
+2. Atspausdiname schemą ant paprasto popieriaus (geriausia kelias kopijas, kad sugadinus iškarto būtų galima pakartoti) - bottom layer paprastai, o silk layer spaudinant padarom veidrodinį atvaizdą (angl. mirror)
 
+Bottom layer
 <img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/01.JPG" />
+Bottom layer
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/33.jpg" />
+Silk layer
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/32.jpg" />
 
 3. Paimam plokštę ir nuvalom nagų lako valikliu
 
@@ -12,13 +17,17 @@
 
 <img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/03.JPG" />
 
-4. Švelniai pašveičiame plokštę puodų šveistuku
+4. Švelniai pašveičiame plokštę puodų šveistuku, kad varis iš matinio pasidarytų blizgus ir kažkiek veidrodinis atspindys matytusi
 
 <img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/04.JPG" />
 
 <img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/05.JPG" />
 
-5. Uždedame popierių su schema ant plokštės ir lyginame įkaitintu lygintuvu
+Jei bus blogai nušveista, tai prastai persikels atvaizdas
+
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/35.jpg" />
+
+5. Uždedame popierių su schema ant plokštės ir lyginame įkaitintu lygintuvu arba praleidžiame per laminatorių
 
 <img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/06.JPG" />
 
@@ -30,6 +39,8 @@
 
 7. Merkiame plokštę į šiltą vandelį. Palaukiame kol popierius atmirks (galima pajudinti, kad procesas paspartėtų) ir bandome švelniai trinant pirštais nutrinti popierių. Dantų šepetėliu švelniai galima pašalinti popierių iš tarpelių (jei schema persikėlė blogai - nuvalom schemą su nagų lako valikliu ir bandom dar kartą)
 
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/34.jpg" />
+
 <img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/09.JPG" />
 
 <img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/10.JPG" />
@@ -39,6 +50,8 @@
 <img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/12.JPG" />
 
 <img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/13.JPG" />
+
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/36.jpg" />
 
 8. Išpjauname plokštę su siaurapjūkliu
 
@@ -74,6 +87,8 @@ arba su ant motoriuko uždėtu diskeliu
 
 <img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/23.JPG" />
 
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/37.jpg" />
+
 13. Sodos ir vandens mišinį sumaišom su vandenilio peroksido ir druskos rūgšties tirpalu kol nebeputos ir taps žydras
 
 <img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/24.JPG" />
@@ -90,10 +105,20 @@ arba su ant motoriuko uždėtu diskeliu
 
 <img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/29.JPG" />
 
-15. Gręžiam skylutes (kadangi grąžtelis sukdamasis be apkrovos gana stipriai kliba į šonus ir sunku pataikyti ant varinės salelės tai pirma reikia prispausti išjungtą grąžtelį prie salelės ir tik tada jį įjungti)
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/38.jpg" />
+
+15. Gręžiam skylutes. Su 0.4mm grąžteliu skylutės (angl. hole) kartais gaunasi permažos, bet lengviau nesuklysti ir nenugręžti visos salelės (angl. pad). Gręžiant su didesnio diametro grąžteliu, grąžtelis sukdamasis be apkrovos gana stipriai kliba į šonus ir sunku pataikyti ant salelės tai pirma reikia prispausti išjungtą grąžtelį prie salelės ir tik tada jį įjungti.
 
 <img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/30.JPG" />
 
-16. Lituojam ir naudojam
+16. Su lygintuvu arba laminatorium uždedam silk layer atvaizdą (šis žingsnis nebūtinas, bet po to lengviau sulituoti detales, kai aišku kurios skylutės priklauso elementui)
+
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/39.jpg" />
+
+17. Lituojam ir naudojam
 
 <img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/31.JPG" />
+
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/40.jpg" />
+
+<img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/41.jpg" />
