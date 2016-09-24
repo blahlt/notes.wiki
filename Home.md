@@ -1,4 +1,4 @@
-0. [PCB](https://github.com/blahlt/notes/wiki/PCB)
+0. [PCB (Printed circuit board)](https://github.com/blahlt/notes/wiki/PCB-(Printed-circuit-board))
 0. [FAT32](https://github.com/blahlt/notes/wiki/FAT32)
 0. [CRC](https://github.com/blahlt/notes/wiki/CRC)
 0. [Arduino DFU (Device Firmware Update)](https://github.com/blahlt/notes/wiki/Arduino-DFU-%28Device-Firmware-Update%29)
