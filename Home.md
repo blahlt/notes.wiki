@@ -43,3 +43,4 @@
 0. [stm8flash kompiliavimas Windows aplinkoje](https://github.com/blahlt/notes/wiki/stm8flash-kompiliavimas-Windows-aplinkoje)
 0. [STM8F103F3P6 (1. Įvadas)](https://github.com/blahlt/notes/wiki/STM8S103F3P6-(1.-%C4%AEvadas))
 0. [Eclipse and Git](https://github.com/blahlt/notes/wiki/Eclipse-and-Git)
+0. [ST-LINK v2 firmware update](https://github.com/blahlt/notes/wiki/ST-LINK-v2-firmware-update)
