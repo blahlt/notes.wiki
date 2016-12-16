@@ -155,3 +155,12 @@
     <td>( )</td>
   </tr>
 <table>
+
+Links:  
+google.com -> lcd direct drive, Direct Drive of LCD Displays  
+http://awawa.hariko.com/avr_lcd_drive_en.html  
+http://www.lxdinc.com/application_notes/index  
+http://www.atmel.com/images/doc8103.pdf  
+http://ww1.microchip.com/downloads/cn/AppNotes/cn011075.pdf  
+https://www.silabs.com/Support%20Documents/TechnicalDocs/an202.pdf  
+http://ww1.microchip.com/downloads/en/AppNotes/00658a.pdf  
