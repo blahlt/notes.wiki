@@ -32,3 +32,10 @@
 
 <h2 id="schema">Schema</h2>
 <img src="https://raw.githubusercontent.com/blahlt/notes/master/ov7670/img/ov7670%20schema.jpg" />
+
+<h2 id="schema">Registrų nuskaitymas su STM32F103C8T6</h2>
+<h3>Schema</h3>
+<img src="https://raw.githubusercontent.com/blahlt/notes/7ed2c9ece4fa0e7958346a0f4ae2d294cd5868aa/ov7670/img/ov7670stm32f103c8t6bitbangregread.png" />
+<h3>Projekto pavyzdys</h3>
+
+[Ov7670 Bit Bang Register Read](https://github.com/blahlt/source/tree/master/arm/examples/stm32f103c8t6/Ov7670BitBangRegRead)
