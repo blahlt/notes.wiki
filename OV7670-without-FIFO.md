@@ -28,6 +28,7 @@
 <tr><td>RESET</td><td>Įvestis (angl. input)</td><td>Atstatymas (angl. reset) (Aktyvus žemas lygis)</td></tr>
 <tr><td>PWDN</td><td>Įvestis (angl. input)</td><td>Išjungimas (angl. power down) (Aktyvus aukštas lygis)</td></tr>
 </table>
+> XCLK signalas būtinas, net naudojant tik SCCB
 
 <h2 id="schema">Schema</h2>
 <img src="https://raw.githubusercontent.com/blahlt/notes/master/ov7670/img/ov7670%20schema.jpg" />
