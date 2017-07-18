@@ -122,3 +122,11 @@ arba su ant motoriuko uždėtu diskeliu
 <img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/40.jpg" />
 
 <img src="https://raw.githubusercontent.com/blahlt/notes/master/pcb/img/41.jpg" />
+
+
+***
+KiCad settings:
+
+Track	0.6mm (Default also good)
+Pad	2.2mm
+Drill	0.4mm
