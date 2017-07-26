@@ -99,6 +99,9 @@ int writeByte(byte data){
 	return 0;
 }
 ```
+Reader / Writer
+----------------
+![reader / writer](https://raw.githubusercontent.com/blahlt/notes/master/smaributton/img/writer.png)
 
 Links
 ----------------
