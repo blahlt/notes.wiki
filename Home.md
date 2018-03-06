@@ -46,3 +46,4 @@
 0. [ST-LINK v2 firmware update](https://github.com/blahlt/notes/wiki/ST-LINK-v2-firmware-update)
 0. [Skystųjų kristalų ekrano valdymas (Liquid crystal display (LCD) driving)](https://github.com/blahlt/notes/wiki/Skyst%C5%B3j%C5%B3-kristal%C5%B3-ekrano-valdymas-(Liquid-crystal-display-(LCD)-driving))
 0. [Smart iButton (TM1990A, DS1990A, RW1990)](https://github.com/blahlt/notes/wiki/Smart-iButton-(TM1990A,-DS1990A,-RW1990))
+0. [NodeMCU (ESP8266)](https://github.com/blahlt/notes/wiki/NodeMCU-(ESP8266))
