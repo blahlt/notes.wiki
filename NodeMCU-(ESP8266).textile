@@ -1,5 +1,5 @@
 CH340 drivers
-http://www.wch.cn/download/CH341SER_ZIP.html
+http://www.wch.cn/download/CH341SER_ZIP.html arba "CH341SER.ZIP":https://github.com/blahlt/notes/blob/master/ch341/CH341SER.ZIP?raw=true
 jungiames i COM3 per putty su 115200 bitrate, paspaudziam reset ir turi matytis tekstas
 
 ===Firmware irasymas ===============================
