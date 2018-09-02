@@ -1,3 +1,10 @@
+!https://raw.githubusercontent.com/blahlt/notes/master/nodemcu/img/esp8266%20nodemcu.png(NodeMCU)!
+!https://raw.githubusercontent.com/blahlt/notes/master/nodemcu/img/esp8266%20nodemcu%20pinout.png(NodeMCU pinout)!
+
+ArduinoIDE Board: NodeMCU 0.9 (ESP-12 Module)
+"arduinoide1":https://raw.githubusercontent.com/blahlt/notes/master/nodemcu/img/arduinoide1.png
+"arduinoide2":https://raw.githubusercontent.com/blahlt/notes/master/nodemcu/img/arduinoide2.png
+
 CH340 drivers
 http://www.wch.cn/download/CH341SER_ZIP.html arba "CH341SER.ZIP":https://github.com/blahlt/notes/blob/master/ch341/CH341SER.ZIP?raw=true
 jungiames i COM3 per putty su 115200 bitrate, paspaudziam reset ir turi matytis tekstas
