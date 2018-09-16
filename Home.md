@@ -26,7 +26,7 @@
 0. [ESP8266 (ESP-03)](https://github.com/blahlt/notes/wiki/ESP8266-%28ESP-03%29)
 0. [STM32F103C8T6](https://github.com/blahlt/notes/wiki/STM32F103C8T6)
 0. [STM32F103C8T6 (1. Bendra informacija)](https://github.com/blahlt/notes/wiki/STM32F103C8T6-%281.-Bendra-informacija%29)
-0. [STM32F103C8T6 (2. Aplinkos (Eclipse) paruošimas)](https://github.com/blahlt/notes/wiki/STM32F103C8T6-%282.-Aplinkos-paruo%C5%A1imas%29)
+0. [STM32F103C8T6 (2. Aplinkos (Eclipse) paruošimas)](https://github.com/blahlt/notes/wiki/STM32F103C8T6-(2.-Aplinkos-(Eclipse)-paruo%C5%A1imas))
 0. [STM32F103C8T6 (2.1. Programos įkėlimas (angl. flashing) (PL2303 USB To RS232 TTL Converter Adapter))](https://github.com/blahlt/notes/wiki/STM32F103C8T6-%282.1.-Programos-%C4%AFk%C4%97limas-%28angl.-flashing%29-%28PL2303-USB-To-RS232-TTL-Converter-Adapter%29%29)
 0. [STM32F103C8T6 (2.2. Programos įkėlimas (angl. flashing) (CP2102 USB 2.0 to TTL UART Module Serial Converter))](https://github.com/blahlt/notes/wiki/STM32F103C8T6-%282.2.-Programos-%C4%AFk%C4%97limas-%28angl.-flashing%29-%28CP2102-USB-2.0-to-TTL-UART-Module-Serial-Converter%29%29)
 0. [STM32F103C8T6 (2.3. Programos įkėlimas (angl. flashing) (ST LINK V2))](https://github.com/blahlt/notes/wiki/STM32F103C8T6-%282.3.-Programos-%C4%AFk%C4%97limas-%28angl.-flashing%29-%28ST-LINK-V2%29%29)
