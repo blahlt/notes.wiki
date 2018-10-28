@@ -50,3 +50,4 @@
 0. [Smart iButton (TM1990A, DS1990A, RW1990)](https://github.com/blahlt/notes/wiki/Smart-iButton-(TM1990A,-DS1990A,-RW1990))
 0. [NodeMCU (ESP8266)](https://github.com/blahlt/notes/wiki/NodeMCU-(ESP8266))
 0. [Neoway M590](https://github.com/blahlt/notes/wiki/Neoway-M590)
+0. [Sonoff](https://github.com/blahlt/notes/wiki/Sonoff)
