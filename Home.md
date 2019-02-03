@@ -38,7 +38,7 @@
 0. [STM32F103C8T6 (6. Aplinkos (Visual Studio Code) paruošimas)](https://github.com/blahlt/notes/wiki/STM32F103C8T6-(6.-Aplinkos-(Visual-Studio-Code)-paruo%C5%A1imas))
 0. [STM32F103C8T6 (6.1 Derinimas (angl. debugging) Visual Studio Code aplinkoje)](https://github.com/blahlt/notes/wiki/STM32F103C8T6-(6.1-Derinimas-(angl.-debugging)-Visual-Studio-Code-aplinkoje))
 0. [Raspberry Pi 2](https://github.com/blahlt/notes/wiki/Raspberry-Pi-2)
-0. [NRF24L01+](https://github.com/blahlt/notes/wiki/NRF24L01-)
+0. [NRF24L01+](https://github.com/blahlt/notes/wiki/NRF24L01)
 0. [STM32F7 Discovery (STM32F746NGH6) (Aplinkos paruošimas)](https://github.com/blahlt/notes/wiki/STM32F7-Discovery-%28STM32F746NGH6%29-%28Aplinkos-paruo%C5%A1imas%29)
 0. [STM32F7 Discovery (STM32F746NGH6) (Naujo projekto paruošimas)](https://github.com/blahlt/notes/wiki/STM32F7-Discovery-%28STM32F746NGH6%29-%28Naujo-projekto-paruo%C5%A1imas%29)
 0. [OV7670 without FIFO](https://github.com/blahlt/notes/wiki/OV7670-without-FIFO)
