@@ -51,4 +51,4 @@
 0. [NodeMCU (ESP8266)](https://github.com/blahlt/notes/wiki/NodeMCU-(ESP8266))
 0. [Neoway M590](https://github.com/blahlt/notes/wiki/Neoway-M590)
 0. [Sonoff](https://github.com/blahlt/notes/wiki/Sonoff)
-0. [ILI9341 (2.4" LCD Shield 8-bit parallel)](https://github.com/blahlt/notes/wiki/ILI9341-(2.4%22-LCD-Shield-8-bit-parallel))
+0. [ILI9341 (2.4" LCD Shield 8-bit parallel)](https://github.com/blahlt/notes/wiki/ILI9341-(2.4''-LCD-Shield-8-bit-parallel))
