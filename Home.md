@@ -43,6 +43,8 @@
   * [Raspberry Pi 2 pinout](https://github.com/blahlt/notes/wiki/Raspberry-Pi-2-pinout)
   * [Raspberry Pi 2 Raspbian diegimas](https://github.com/blahlt/notes/wiki/Raspberry-Pi-2-Raspbian-diegimas)
   * [Raspberry Pi 2 ir .NET Core MVC](https://github.com/blahlt/notes/wiki/Raspberry-Pi-2-ir-.NET-Core-MVC)
+  * Raspberry Pi 2 Smart home
+    * [Raspberry Pi 2 Raspbian Stretch](https://github.com/blahlt/notes/wiki/Raspberry-Pi-2-Raspbian-Stretch)
 * [NRF24L01+](https://github.com/blahlt/notes/wiki/NRF24L01)
 * STM32F7 Discovery
   * [STM32F7 Discovery (STM32F746NGH6) (Aplinkos paruošimas)](https://github.com/blahlt/notes/wiki/STM32F7-Discovery-%28STM32F746NGH6%29-%28Aplinkos-paruo%C5%A1imas%29)
