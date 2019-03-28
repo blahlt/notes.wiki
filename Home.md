@@ -10,7 +10,6 @@
 * Atmega
   * [Atmega8](https://github.com/blahlt/notes/wiki/Atmega8)
   * [Atmega16](https://github.com/blahlt/notes/wiki/Atmega16)
-* [Eclipse ir AVR](https://github.com/blahlt/notes/wiki/Eclipse-ir-AVR)
 * [Internet 2 nic](https://github.com/blahlt/notes/wiki/Internet-2-nic)
 * [Notepad++ tips & tricks](https://github.com/blahlt/notes/wiki/Notepad---tips-&-tricks)
 * [Proteus](https://github.com/blahlt/notes/wiki/Proteus)
@@ -40,7 +39,10 @@
   * [STM32F103C8T6 (5. USB)](https://github.com/blahlt/notes/wiki/STM32F103C8T6-%285.-USB%29)
   * [STM32F103C8T6 (6. Aplinkos (Visual Studio Code) paruošimas)](https://github.com/blahlt/notes/wiki/STM32F103C8T6-(6.-Aplinkos-(Visual-Studio-Code)-paruo%C5%A1imas))
     * [STM32F103C8T6 (6.1 Derinimas (angl. debugging) Visual Studio Code aplinkoje)](https://github.com/blahlt/notes/wiki/STM32F103C8T6-(6.1-Derinimas-(angl.-debugging)-Visual-Studio-Code-aplinkoje))
-* [Raspberry Pi 2 pinout](https://github.com/blahlt/notes/wiki/Raspberry-Pi-2-pinout)
+* Raspberry Pi 2
+  * [Raspberry Pi 2 pinout](https://github.com/blahlt/notes/wiki/Raspberry-Pi-2-pinout)
+  * [Raspberry Pi 2 Raspbian diegimas](https://github.com/blahlt/notes/wiki/Raspberry-Pi-2-Raspbian-diegimas)
+  * [Raspberry Pi 2 ir .NET Core MVC](https://github.com/blahlt/notes/wiki/Raspberry-Pi-2-ir-.NET-Core-MVC)
 * [NRF24L01+](https://github.com/blahlt/notes/wiki/NRF24L01)
 * STM32F7 Discovery
   * [STM32F7 Discovery (STM32F746NGH6) (Aplinkos paruošimas)](https://github.com/blahlt/notes/wiki/STM32F7-Discovery-%28STM32F746NGH6%29-%28Aplinkos-paruo%C5%A1imas%29)
@@ -49,7 +51,9 @@
 * STM8F103 (STM8F103F3P6)
   * [stm8flash kompiliavimas Windows aplinkoje](https://github.com/blahlt/notes/wiki/stm8flash-kompiliavimas-Windows-aplinkoje)
   * [STM8F103F3P6 (1. Įvadas)](https://github.com/blahlt/notes/wiki/STM8S103F3P6-(1.-%C4%AEvadas))
-* [Eclipse and Git](https://github.com/blahlt/notes/wiki/Eclipse-and-Git)
+* Eclipse
+  * [Eclipse ir AVR](https://github.com/blahlt/notes/wiki/Eclipse-ir-AVR)
+  * [Eclipse and Git](https://github.com/blahlt/notes/wiki/Eclipse-and-Git)
 * [ST-LINK v2 firmware update](https://github.com/blahlt/notes/wiki/ST-LINK-v2-firmware-update)
 * [Skystųjų kristalų ekrano valdymas (Liquid crystal display (LCD) driving)](https://github.com/blahlt/notes/wiki/Skyst%C5%B3j%C5%B3-kristal%C5%B3-ekrano-valdymas-(Liquid-crystal-display-(LCD)-driving))
 * [Smart iButton (TM1990A, DS1990A, RW1990)](https://github.com/blahlt/notes/wiki/Smart-iButton-(TM1990A,-DS1990A,-RW1990))
