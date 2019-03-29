@@ -19,4 +19,4 @@ pi@raspberrypi:/mnt/pihdd/rabbitmq $ docker build -t arm32v7/rabbitmq:mqttandmng
 ```bash
 pi@raspberrypi:~ $ docker run -d --hostname my-rabbit --name some-rabbit --restart=unless-stopped --net=host arm32v7/rabbitmq:mqttandmng
 ```
-4. Atsidarome **RabbitMQ Management** puslapį (pvz.: http://192.168.0.105:15672), pridedam naują vartotoją (pvz.: ruser:rpass) ir padarom "Set permission"
+4. Atsidarome **RabbitMQ Management** puslapį (pvz.: http://192.168.0.106:15672), pridedam naują vartotoją (pvz.: ruser:rpass) ir padarom "Set permission"
