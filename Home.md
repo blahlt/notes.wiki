@@ -47,6 +47,7 @@
     * [Raspberry Pi 2 Raspbian Stretch](https://github.com/blahlt/notes/wiki/Raspberry-Pi-2-Raspbian-Stretch)
     * [Raspberry Pi 2 external (2.5'' HDD)](https://github.com/blahlt/notes/wiki/Raspberry-Pi-2-external-(2.5''-HDD))
     * [Raspberry Pi 2 Docker](https://github.com/blahlt/notes/wiki/Raspberry-Pi-2-Docker)
+    * [Raspberry Pi 2 Docker Compose](https://github.com/blahlt/notes/wiki/Raspberry-Pi-2-Docker-Compose)
     * [Raspberry Pi 2 read only filesystem](https://github.com/blahlt/notes/wiki/Raspberry-Pi-2-read-only-filesystem)
     * [Raspberry Pi 2 Home Assistant on Docker](https://github.com/blahlt/notes/wiki/Raspberry-Pi-2-Home-Assistant-on-Docker)
     * [Raspberry Pi 2 RabbitMQ on Docker](https://github.com/blahlt/notes/wiki/Raspberry-Pi-2-RabbitMQ-on-Docker)
