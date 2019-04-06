@@ -49,8 +49,7 @@
     * [Raspberry Pi 2 Docker](https://github.com/blahlt/notes/wiki/Raspberry-Pi-2-Docker)
     * [Raspberry Pi 2 Docker Compose](https://github.com/blahlt/notes/wiki/Raspberry-Pi-2-Docker-Compose)
     * [Raspberry Pi 2 read only filesystem](https://github.com/blahlt/notes/wiki/Raspberry-Pi-2-read-only-filesystem)
-    * [Raspberry Pi 2 Home Assistant on Docker](https://github.com/blahlt/notes/wiki/Raspberry-Pi-2-Home-Assistant-on-Docker)
-    * [Raspberry Pi 2 RabbitMQ on Docker](https://github.com/blahlt/notes/wiki/Raspberry-Pi-2-RabbitMQ-on-Docker)
+    * [Raspberry Pi 2 Home Assistant and RabbitMQ on Docker](https://github.com/blahlt/notes/wiki/Raspberry-Pi-2-Home-Assistant-and-RabbitMQ-on-Docker)
 * [NRF24L01+](https://github.com/blahlt/notes/wiki/NRF24L01)
 * STM32F7 Discovery
   * [STM32F7 Discovery (STM32F746NGH6) (Aplinkos paruošimas)](https://github.com/blahlt/notes/wiki/STM32F7-Discovery-%28STM32F746NGH6%29-%28Aplinkos-paruo%C5%A1imas%29)
