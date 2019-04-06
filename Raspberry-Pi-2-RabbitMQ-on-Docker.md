@@ -1,5 +1,7 @@
 1. Sukuriam kataloga **RabbitMQ** konfigūracijos failams:
+```bash
 pi@raspberrypi:~ $ sudo mkdir -p /mnt/pihdd/rabbitmq/config && sudo chmod a+w /mnt/pihdd/rabbitmq/config && sudo mkdir -p /mnt/pihdd/rabbitmq/data && sudo chmod a+w /mnt/pihdd/rabbitmq/data
+```
 
 2. Sukuriam **Dockerfile** failą, kuriame pridedam **rabbitmq_mqtt** (plugin'as, kad veiktu mqtt su 1883 portu) ir **management** plugin'us (https://www.rabbitmq.com/mqtt.html#enabling-plugin, https://hub.docker.com/r/arm32v7/rabbitmq/#enabling-plugins):
 ```bash
