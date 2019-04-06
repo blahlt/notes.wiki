@@ -84,6 +84,27 @@ Creating home-assistant ... done
 
 9. Naršyklėje atidarome **Home Assistant** (pvz. http://192.168.0.106:8123) ir sukuriam vartotoją (pvz.: hauser:hapass)
 
+### Home Assistant paleidimas atskirai:
+```bash
+pi@raspberrypi:~ $ docker run --init -d \
+--name="home-assistant" \
+-v /mnt/pihdd/homeassistant:/config \
+-v /etc/localtime:/etc/localtime:ro \
+--restart=unless-stopped \
+--net=host \
+homeassistant/raspberrypi2-homeassistant
+```
+### RabbitMQ paleidimas atskirai:
+```bash
+pi@raspberrypi:~ $ docker run -d \
+--hostname my-rabbit \
+--name some-rabbit \
+-v /mnt/pihdd/rabbitmq/config:/etc/rabbitmq \
+-v /mnt/pihdd/rabbitmq/data:/var/lib/rabbitmq \
+--restart=unless-stopped \
+--net=host \
+arm32v7/rabbitmq:mqttandmng
+```
 
 Links:
 * https://www.home-assistant.io/docs/installation/docker/
