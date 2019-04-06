@@ -1,8 +1,8 @@
-1. Sudiegiam Docker:
+1. Sudiegiam **Docker**:
 ```bash
 pi@raspberrypi:~ $ curl -fsSL get.docker.com -o get-docker.sh && sh get-docker.sh
 ```
-2. Įtraukiam vartotoją į **docker** grupę, kad Docker komandos veiktų su šiuo (pi) vartotoju:
+2. Įtraukiam vartotoją į **docker** grupę, kad **Docker** komandos veiktų su šiuo (pi) vartotoju:
 ```bash
 pi@raspberrypi:~ $ sudo gpasswd -a $USER docker
 ```
@@ -34,3 +34,7 @@ pi@raspberrypi:~ $ sudo sudo systemctl start docker
 ```bash
 pi@raspberrypi:~ $ sudo systemctl is-active docker
 ```
+
+Links:
+* https://medium.freecodecamp.org/the-easy-way-to-set-up-docker-on-a-raspberry-pi-7d24ced073ef
+* https://linuxconfig.org/how-to-move-docker-s-default-var-lib-docker-to-another-directory-on-ubuntu-debian-linux
