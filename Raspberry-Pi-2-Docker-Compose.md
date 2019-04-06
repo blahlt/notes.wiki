@@ -49,4 +49,4 @@ pi@raspberrypi:/mnt/pihdd/gitrep/compose $ cd /mnt/pihdd && sudo rm -rf gitrep
 ```
 
 Links:  
-https://www.berthon.eu/2017/getting-docker-compose-on-raspberry-pi-arm-the-easy-way/
+* https://www.berthon.eu/2017/getting-docker-compose-on-raspberry-pi-arm-the-easy-way/
