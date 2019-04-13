@@ -1,5 +1,7 @@
-1. Routeryje padarom port forward 443->8123 (192.168.0.106)
-2. Duckdns.org sukuriam domain
+1. Routeryje padarom port forward 443->8123 (192.168.0.106):  
+![](https://raw.githubusercontent.com/blahlt/notes/master/rpi2/img/portforward.png)
+2. Duckdns.org sukuriam domain:  
+![](https://raw.githubusercontent.com/blahlt/notes/master/rpi2/img/duckdns.png)
 3. Nuklonuojam **certbot**:
 ```bash
 pi@raspberrypi:~ $ sudo mkdir -p /mnt/pihdd/letsencrypt && cd /mnt/pihdd/letsencrypt
