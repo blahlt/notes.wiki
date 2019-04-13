@@ -114,3 +114,8 @@ http:
 $ docker-compose -f homeassistant.yml restart
 ```
 12. Naršyklėje bandome ar veikia http://your_site.duckdns.org
+
+Links:
+* https://www.humankode.com/ssl/how-to-set-up-free-ssl-certificates-from-lets-encrypt-using-docker-and-nginx
+* https://certbot.eff.org/docs/using.html#
+* https://certbot.eff.org/docs/using.html#where-are-my-certificates
