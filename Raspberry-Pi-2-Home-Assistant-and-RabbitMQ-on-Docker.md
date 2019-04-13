@@ -84,6 +84,24 @@ Creating home-assistant ... done
 
 9. Naršyklėje atidarome **Home Assistant** (pvz. http://192.168.0.106:8123) ir sukuriam vartotoją (pvz.: hauser:hapass)
 
+10. Papildome **Home Assistant** konfigūraciją, kad būtų naudojamas **RabbitMQ**:
+```bash
+pi@raspberrypi:~ $ sudo nano /mnt/pihdd/homeassistant/configuration.yaml
+```
+Įrašome šias eilutes (192.168.0.106 - RabbitMQ adresas):
+```
+mqtt:
+  broker: 192.168.0.106
+  port: 1883
+  username: ruser
+  password: rpass
+```
+
+11. Restartuojame **Home Assistant** konteinerį, kad būtų naudojama  nauja konfigūraciją:
+```bash
+pi@raspberrypi:~ $ docker restart <HomeAssistantContainerId>
+```
+
 ### Home Assistant paleidimas atskirai:
 ```bash
 pi@raspberrypi:~ $ docker run --init -d \
