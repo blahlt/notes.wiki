@@ -66,7 +66,7 @@
 * [Smart iButton (TM1990A, DS1990A, RW1990)](https://github.com/blahlt/notes/wiki/Smart-iButton-(TM1990A,-DS1990A,-RW1990))
 * ESP8266
   * [NodeMCU](https://github.com/blahlt/notes/wiki/NodeMCU-(ESP8266))
-  * [ESP-03](https://github.com/blahlt/notes/wiki/ESP-03-(ESP8266))
+  * [ESP-03 (Pinout, AT-Commands)](https://github.com/blahlt/notes/wiki/ESP-03-(ESP8266))
 * [Neoway M590](https://github.com/blahlt/notes/wiki/Neoway-M590)
 * [Sonoff](https://github.com/blahlt/notes/wiki/Sonoff)
 * [ILI9341 (2.4" LCD Shield 8-bit parallel)](https://github.com/blahlt/notes/wiki/ILI9341-(2.4''-LCD-Shield-8-bit-parallel))
