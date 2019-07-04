@@ -24,7 +24,6 @@
 * [TI piccolo c2000](https://github.com/blahlt/notes/wiki/TI-piccolo-c2000)
 * [WAMP](https://github.com/blahlt/notes/wiki/wamp)
 * [xbox rgh hdd](https://github.com/blahlt/notes/wiki/xbox-rgh-hdd)
-* [ESP8266 (ESP-03)](https://github.com/blahlt/notes/wiki/ESP8266-%28ESP-03%29)
 * STM32F103 (STM32F103C8T6 Bluepill)
   * [STM32F103C8T6](https://github.com/blahlt/notes/wiki/STM32F103C8T6)
   * [STM32F103C8T6 (1. Bendra informacija)](https://github.com/blahlt/notes/wiki/STM32F103C8T6-%281.-Bendra-informacija%29)
@@ -66,7 +65,8 @@
 * [Skystųjų kristalų ekrano valdymas (Liquid crystal display (LCD) driving)](https://github.com/blahlt/notes/wiki/Skyst%C5%B3j%C5%B3-kristal%C5%B3-ekrano-valdymas-(Liquid-crystal-display-(LCD)-driving))
 * [Smart iButton (TM1990A, DS1990A, RW1990)](https://github.com/blahlt/notes/wiki/Smart-iButton-(TM1990A,-DS1990A,-RW1990))
 * ESP8266
-  * [NodeMCU (ESP8266)](https://github.com/blahlt/notes/wiki/NodeMCU-(ESP8266))
+  * [NodeMCU](https://github.com/blahlt/notes/wiki/NodeMCU-(ESP8266))
+  * [ESP-03](https://github.com/blahlt/notes/wiki/ESP8266-%28ESP-03%29)
 * [Neoway M590](https://github.com/blahlt/notes/wiki/Neoway-M590)
 * [Sonoff](https://github.com/blahlt/notes/wiki/Sonoff)
 * [ILI9341 (2.4" LCD Shield 8-bit parallel)](https://github.com/blahlt/notes/wiki/ILI9341-(2.4''-LCD-Shield-8-bit-parallel))
