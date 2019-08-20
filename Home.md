@@ -68,6 +68,7 @@
   * [NodeMCU](https://github.com/blahlt/notes/wiki/NodeMCU-(ESP8266))
   * [ESP-03 (Pinout, AT-Commands)](https://github.com/blahlt/notes/wiki/ESP-03-(ESP8266))
   * [ESP-03 (ESP8266) and MQTT](https://github.com/blahlt/notes/wiki/ESP-03-(ESP8266)-and-MQTT)
+  * [ESP-01F (ESP8285)](https://github.com/blahlt/notes/wiki/ESP-01F-(ESP8285))
 * [Neoway M590](https://github.com/blahlt/notes/wiki/Neoway-M590)
 * [Sonoff](https://github.com/blahlt/notes/wiki/Sonoff)
 * [ILI9341 (2.4" LCD Shield 8-bit parallel)](https://github.com/blahlt/notes/wiki/ILI9341-(2.4''-LCD-Shield-8-bit-parallel))
