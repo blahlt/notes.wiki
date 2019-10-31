@@ -13,3 +13,6 @@ Neoway M590 GSM/GPRS
 Jungiames su Putty (type: serial, speed: 9600)
 
 [CP2101 drivers](https://github.com/blahlt/notes/tree/master/cp210x)
+
+Links:
+* http://www.wzona.info/2017/04/pigus-gsm-modulis-neoway-m590e.html
