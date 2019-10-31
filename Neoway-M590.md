@@ -11,3 +11,5 @@ Neoway M590 GSM/GPRS
 <tr><td></td><td></td><td>BOOT (sujungiam su GND)</td></tr>
 <table>
 Jungiames su Putty (type: serial, speed: 9600)
+
+[CP2101 drivers](https://github.com/blahlt/notes/tree/master/cp210x)
