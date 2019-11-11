@@ -71,6 +71,6 @@
   * [ESP-01F (ESP8285)](https://github.com/blahlt/notes/wiki/ESP-01F-(ESP8285))
 * ESP32
   * [ESP32 Camera WebServer](https://github.com/blahlt/notes/wiki/ESP32-Camera-WebServer)
-* [Neoway M590](https://github.com/blahlt/notes/wiki/Neoway-M590)
+* [Neoway M590E](https://github.com/blahlt/notes/wiki/Neoway-M590E)
 * [Sonoff](https://github.com/blahlt/notes/wiki/Sonoff)
 * [ILI9341 (2.4" LCD Shield 8-bit parallel)](https://github.com/blahlt/notes/wiki/ILI9341-(2.4''-LCD-Shield-8-bit-parallel))
