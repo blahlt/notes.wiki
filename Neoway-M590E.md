@@ -13,16 +13,16 @@ Neoway M590E GSM/GPRS
 
 [CP2101 drivers](https://github.com/blahlt/notes/tree/master/cp210x)
 
-1. Pasileidus PuTTY nustatome Serial line (CP2101 COM porto numeris), Speed: 9600 ir Connection type: Serial ir spaudžiam Open  
+1. Pasileidus **PuTTY** nustatome **Serial line** (CP2101 COM porto numeris), **Speed:** 9600 ir **Connection type:** Serial ir spaudžiam **Open**  
 ![](https://raw.githubusercontent.com/blahlt/notes/master/m590e/img/00.jpg)
 
-2. Jei konsolę rašo tik MODEM:STARTUP tai tikėtina, kad neužtenka maitinimo šaltinio srovės (tik CP2101 neužtenka, reikia išorinio maitinimo šaltinio)  
+2. Jei konsolę rašo tik **MODEM:STARTUP** tai tikėtina, kad neužtenka maitinimo šaltinio srovės (tik CP2101 neužtenka, reikia išorinio maitinimo šaltinio)  
 ![](https://raw.githubusercontent.com/blahlt/notes/master/m590e/img/01.jpg)
 
-3. Jei su maitinimu viskas gerai po MODEM:STARTUP po keletos sekundžių turi pasirodyti +PBREADY užrašas. +PBREADY (Phonebook is ready) reiškia, kad SIM kortelė paruošta.  
+3. Jei su maitinimu viskas gerai po **MODEM:STARTUP** po keletos sekundžių turi pasirodyti **+PBREADY** užrašas. **+PBREADY** (Phonebook is ready) reiškia, kad SIM kortelė paruošta.  
 ![](https://raw.githubusercontent.com/blahlt/notes/master/m590e/img/02.jpg)
 
-4. Rašome komandą AT ir turime gauti atsakymą OK:
+4. Rašome komandą **AT** ir turime gauti atsakymą **OK**:
 ```
 MODEM:STARTUP
 
