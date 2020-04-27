@@ -38,6 +38,7 @@
   * [STM32F103C8T6 (5. USB)](https://github.com/blahlt/notes/wiki/STM32F103C8T6-%285.-USB%29)
   * [STM32F103C8T6 (6. Aplinkos (Visual Studio Code) paruošimas)](https://github.com/blahlt/notes/wiki/STM32F103C8T6-(6.-Aplinkos-(Visual-Studio-Code)-paruo%C5%A1imas))
     * [STM32F103C8T6 (6.1 Derinimas (angl. debugging) Visual Studio Code aplinkoje)](https://github.com/blahlt/notes/wiki/STM32F103C8T6-(6.1-Derinimas-(angl.-debugging)-Visual-Studio-Code-aplinkoje))
+  * [STM32F103C8T6 (7. Aplinkos (ArduinoIDE) paruošimas)](https://github.com/blahlt/notes/wiki/STM32F103C8T6-(7.-Aplinkos-(ArduinoIDE)-paruo%C5%A1imas))
 * Raspberry Pi 2
   * [Raspberry Pi 2 pinout](https://github.com/blahlt/notes/wiki/Raspberry-Pi-2-pinout)
   * [Raspberry Pi 2 Raspbian diegimas](https://github.com/blahlt/notes/wiki/Raspberry-Pi-2-Raspbian-diegimas)
