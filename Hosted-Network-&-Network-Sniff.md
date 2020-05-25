@@ -10,20 +10,21 @@
 > netsh wlan show drivers
 ```
 Jei matosi "**Hosted network supported: Yes**" tai reiškia, kad palaiko:  
-[img yes]  
+![](https://raw.githubusercontent.com/blahlt/notes/master/hostednetwork/img/support-yes.png)  
 Jei matosi "**Hosted network supported: No**" tai reiškia, kad nepalaiko:  
-[img no]  
+![](https://raw.githubusercontent.com/blahlt/notes/master/hostednetwork/img/support-no.png)  
 
 3. Sukonfigūruojam:
 ```
 > netsh wlan set hostednetwork mode=allow ssid=JUSU_SSID key=JUSU_SLAPTAZODIS
 ```
-[img set]
+![](https://raw.githubusercontent.com/blahlt/notes/master/hostednetwork/img/set.png)
 
 4. Startuojam:
 ```
 > netsh wlan start hostednetwork
 ```
+![](https://raw.githubusercontent.com/blahlt/notes/master/hostednetwork/img/start.png)
 
 5. Ant adapterio, kuris turi internetą **Sharing** tab'e uždedam varnele ant "**Allow other network users to connect through this computer's Internet connection**"
 
