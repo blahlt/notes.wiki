@@ -53,5 +53,5 @@ Parodo konfigūraciją:
 > netsh wlan show hostednetwork setting=security
 ```
 
-Nuorodos:
+# Nuorodos
 * https://www.windowscentral.com/how-turn-your-windows-10-pc-wireless-hotspot
