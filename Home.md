@@ -72,6 +72,7 @@
   * [ESP-03 (Pinout, AT-Commands)](https://github.com/blahlt/notes/wiki/ESP-03-(ESP8266))
   * [ESP-03 (ESP8266) and MQTT](https://github.com/blahlt/notes/wiki/ESP-03-(ESP8266)-and-MQTT)
   * [ESP-01F (ESP8285)](https://github.com/blahlt/notes/wiki/ESP-01F-(ESP8285))
+  * [WIFI-NodeM-ESP8266](https://github.com/blahlt/notes/wiki/WIFI-NodeM-ESP8266)
 * ESP32
   * [ESP32 Camera WebServer](https://github.com/blahlt/notes/wiki/ESP32-Camera-WebServer)
 * [Neoway M590E](https://github.com/blahlt/notes/wiki/Neoway-M590E)
