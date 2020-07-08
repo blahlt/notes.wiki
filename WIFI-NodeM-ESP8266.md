@@ -34,12 +34,14 @@ Size: 4.8x2.5cm/1.89x0.98inch
 ```c
 void setup() {
   pinMode(LED_BUILTIN, OUTPUT);
+  Serial.begin(115200);
 }
 
 void loop() {
   digitalWrite(LED_BUILTIN, LOW); // Led ON
-  delay(100);
+  delay(1000);
   digitalWrite(LED_BUILTIN, HIGH); // Led OFF
   delay(1000);
+  Serial.println("Hello!");
 }
 ```
