@@ -66,3 +66,4 @@ Monopolinės antenos ilgis: ~86.5mm
 * https://pdacontrolen.com/comunication-lora-esp8266-radio-rfm95-1/ (neveikia, nes neteisingai sujungti moduliai)
 * https://github.com/JhonControl/ESP8266-LoRa-RFM95/blob/master/Transm_LoRa_ESP8266/Transm_LoRa_ESP8266.ino
 * https://learn.adafruit.com/adafruit-feather-32u4-radio-with-lora-radio-module/using-the-rfm-9x-radio
+* https://randomnerdtutorials.com/esp32-lora-rfm95-transceiver-arduino-ide/
