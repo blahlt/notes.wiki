@@ -29,7 +29,8 @@ Size: 4.8x2.5cm/1.89x0.98inch
 2. Sudiegiam [CH341SER.ZIP ](https://github.com/blahlt/notes/blob/master/ch341/CH341SER.ZIP?raw=true)
 3. **File->Preferences**, prie **Additional Boards Manager URLs** pridedam **http://arduino.esp8266.com/stable/package_esp8266com_index.json** ir spaudžiam **OK**
 4. **Tools->Board:...->Boards Manager...**, įrašom **esp8266** ir paspaudžiam **Install** ant **esp8266 by ESP8266 Community**
-5. **Tools->Board:...->NodeMCU 1.0 (ESP-12E Module)**
+5. **Tools->Board:...->NodeMCU 1.0 (ESP-12E Module)**  
+![tools menu](https://raw.githubusercontent.com/blahlt/notes/master/nodem/img/WIFI-NodeM-ESP8266-CH340G%20Arduinoide%20toolsmenu.png)
 6. Parašom kodą, prijungiam USB, pasirenkam **Port** ir spaudžiam **Upload**
 ```c
 void setup() {
