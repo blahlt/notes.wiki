@@ -139,9 +139,11 @@ Dalyba:
 </pre>
 
 <h2 id="crccalculate">CRC skaičiavimas</h2>
-CRC skaičiavimas yra ne kas kita kaip "CRC aritmetikos" dalyba. Prieš atliekant skaičiavimus yra pasirenkamas daliklis - norimo pločio (aukščiausio 1 bito pozicija (bitai skaičiuojami nuo nulio!). CRC-16 plotis yra 16, CRC-32 - 32 ir t.t.) polinomas.
+CRC skaičiavimas yra ne kas kita kaip "CRC aritmetikos" dalyba. Prieš atliekant skaičiavimus yra pasirenkama, kokio pločio (n - bitų) kontrolinę sumą norime apskaičiuoti. Nuo to priklauso ir daliklio - polinomo (n+1 pločio) pasirinkimas.  
 
-Tarkim, kad turim duomenis sudarytus is 1101011011 bitų sekos ir norim apskaičiuoti CRC-4 pagal x<sup>4</sup>+x+1 polinomą (atitinka 10011 bitų seką, o plotis yra 4). Prie duomenų sekos yra pridedama polinomo pločio skaičiaus "nulinių" bitų ("1101011011" + "0000" = "11010110110000") ir atlikama dalyba tarp naujai gautos sekos ir atitinkamos polinomo bitų sekos:
+> CRC-4 rezultatas yra 4 bitų pločio, bet polimonas 5(!), CRC-16 - rezultatas 16 bitų, bet polinomas 17(!), CRC-32 - rezultatas 32 bitų, bet polinomas 33(!) ir t.t.
+
+Tarkim, kad turim duomenis sudarytus is 1101011011 bitų sekos ir norim apskaičiuoti CRC-4 (rezultatas bus 4 bitų pločio) pagal x<sup>4</sup>+0\*x<sup>3</sup>+0\*x<sup>2</sup>+x+1 = x<sup>4</sup>+x+1 polinomą, kuris atitinka 10011 bitų seką (5 bitų pločio). Prie duomenų sekos yra "pridedama" tiek "nulinių" bitų, koks yra rezultato plotis (CRC-4 atveju - 4) ("1101011011" + "0000" = "11010110110000") ir atliekama dalyba tarp naujai gautos sekos ir atitinkamos polinomo bitų sekos:
 
 <pre>
            1100001010
@@ -177,8 +179,8 @@ Tarkim, kad turim duomenis sudarytus is 1101011011 bitų sekos ir norim apskaič
 </pre>
 
 Trumpai tariant yra trys žingsniai:
- * Pasirenkamas W pločio (pavyzdyje - 4) polinomas G (pavyzdyje - x<sup>4</sup>+x+1)
- * Duomenys papildomi W pločio skaičiumi "nulinių" bitų (pavyzdyje - 0000) ir gauname naujus duomenis M' (pavyzdyje - 11010110110000)
+ * Pasirenkamas W pločio (pavyzdyje - 5) polinomas G (pavyzdyje - x<sup>4</sup>+0\*x<sup>3</sup>+0\*x<sup>2</sup>+x+1 = x<sup>4</sup>+x+1)
+ * Duomenys papildomi "W pločio"-1 skaičiumi "nulinių" bitų (pavyzdyje - 0000) ir gauname naujus duomenis M' (pavyzdyje - 11010110110000)
  * Atliekę dalybą M' (pavyzdyje - 11010110110000) iš G (pavyzdyje - 10011) gaunam liekaną (pavyzdyje - 1110), kuri ir yra kontrolinė suma
 
 <h2 id="crcsimplealgorithm">Paprasta CRC algoritmo implementacija</h2>
@@ -194,6 +196,8 @@ Trumpai tariant yra trys žingsniai:
 [TODO]
 
 <h2 id="crclinks">Nuorodos</h2>
+
+* http://www.sunshine2k.de/articles/coding/crc/understanding_crc.html
 * http://www.maximintegrated.com/app-notes/index.mvp/id/3969
 * https://marcel.wanda.ch/Tutorial/CRC/CyclicRedundancyCheck
 * http://www.ross.net/crc/download/crc_v3.txt
