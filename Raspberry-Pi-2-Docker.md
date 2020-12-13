@@ -2,14 +2,6 @@
 ```bash
 pi@raspberrypi:~ $ curl -fsSL get.docker.com -o get-docker.sh && sh get-docker.sh
 ```
-Jei rodo klaidą "curl: (60) SSL certificate problem: certificate is not yet valid" tai:
-```
-pi@raspberrypi:~ $ wget --no-check-certificate https://curl.haxx.se/ca/cacert.pem
-pi@raspberrypi:~ $ mv cacert.pem cacert.crt
-pi@raspberrypi:~ $ sudo mv cacert.crt /usr/local/share/ca-certificates/
-pi@raspberrypi:~ $ sudo update-ca-certificates
-```
-
 2. Įtraukiam vartotoją į **docker** grupę, kad **Docker** komandos veiktų su šiuo (pi) vartotoju:
 ```bash
 pi@raspberrypi:~ $ sudo gpasswd -a $USER docker
