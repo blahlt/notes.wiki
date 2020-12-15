@@ -26,11 +26,26 @@ pi@raspberrypi:~ $ sudo nano /etc/containerd/config.toml
 ```
 ir pakeičiam **root** ir **state** reikšmes atitinkamai į **/mnt/pihdd/containerd/root** ir **/mnt/pihdd/containerd/state**
 
-7. Startuojam **docker** servisą (kartu startuoja ir **containerd** servisas):
+7. Sukuriam katalogą docker'iui ir perkeliam failus
 ```bash
-pi@raspberrypi:~ $ sudo sudo systemctl start docker
+pi@raspberrypi:~ $ sudo mkdir /mnt/pihdd/docker
+pi@raspberrypi:~ $ sudo rsync -aqxP /var/lib/docker/ /mnt/pihdd/docker
 ```
-8. Patikrinam ar veikia **docker** servisas:
+8. Sukonfigūruojam servisą:
+```bash
+pi@raspberrypi:~ $ sudo nano /lib/systemd/system/docker.service
+```
+ir pakeiciam eilutę  
+**ExecStart=/usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock**  
+į  
+**ExecStart=/usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock -g /mnt/pihdd/docker**
+
+9. Startuojam **docker** servisą (kartu startuoja ir **containerd** servisas):
+```bash
+pi@raspberrypi:~ $ sudo systemctl daemon-reload
+pi@raspberrypi:~ $ sudo systemctl start docker
+```
+10. Patikrinam ar veikia **docker** servisas:
 ```bash
 pi@raspberrypi:~ $ sudo systemctl is-active docker
 ```
