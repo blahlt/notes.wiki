@@ -14,7 +14,10 @@ $ docker run --rm arm32v7/influxdb influxd config > influxdb.conf
 $ mkdir config && mv influxdb.conf config
 $ nano config/influxdb.conf
 ```
-pakeičiam **reporting-disabled = false** į **reporting-disabled = true** ir išsaugom
+pakeičiam  
+**reporting-disabled = false** į **reporting-disabled = true**  
+**store-enabled = true** į **store-enabled = false**  
+ir išsaugom
 
 3. Sukuriam katalogą duomenims:
 ```bash
