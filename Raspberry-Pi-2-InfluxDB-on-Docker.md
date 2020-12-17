@@ -37,7 +37,7 @@ $ docker run \
 	arm32v7/influxdb -config /etc/influxdb/influxdb.conf
 ```
 
-5. Paleidžiam **influx** klientą atskirame konteineryje ir pažiūrim duomenų bazes (InfluxDB po paleidimo sukuria **_internal** duomenų bazę):
+5. Paleidžiam **influx** klientą atskirame konteineryje ir pažiūrim duomenų bazes (šiuo metu nėra nė vienos duomenų bazės):
 ```bash
 $ docker run --rm --link=influxdb -it arm32v7/influxdb influx -host influxdb
 Connected to http://influxdb:8086 version 1.8.3
@@ -46,6 +46,5 @@ InfluxDB shell version: 1.8.3
 name: databases
 name
 ----
-_internal
 >
 ```
