@@ -1,3 +1,5 @@
+**Dėmesio**: Atnaujinant į **V2.J37.S7** išmetė klaidos pranešimą **V2.J37.S7 upgrade error**, bet bandant antrą kartą viskas suveikė ir sukėlė firmware.
+
 1. Jei jungiantis prie mikrokontrolerio per ST-LINK v2 pradėjo rodyti pranešimą apie pasenusią firmware tai galima ją atnaujinti  
 <img src="https://raw.githubusercontent.com/blahlt/notes/master/stlinkv2update/img/01.jpg" />
 
