@@ -29,6 +29,10 @@ wpa-group CCMP TKIP
 wpa-ssid "wifi_ssid"
 wpa-psk "wifi_password"
 ```
+
+ALT+33 = !  
+ALT+34 = "  
+  
 4. Jei boot metu rodo klaidą "**_Failed to start dhcpcd on all devices_**", tikriausiai yra keli dhcp klientai, todel patikrinam: `dpkg -l | grep dhcp`  
 Parodys, kad yra **dhcpcd5** ir **isc-dhcp-client**:
 ```
