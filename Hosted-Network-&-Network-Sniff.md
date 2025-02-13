@@ -26,7 +26,7 @@ Jei matosi "**Hosted network supported: No**" tai reiškia, kad nepalaiko:
 ```
 ![](https://raw.githubusercontent.com/blahlt/notes/master/hostednetwork/img/start.png)
 
-5. Ant adapterio, kuris turi internetą **Sharing** tab'e uždedam varnele ant "**Allow other network users to connect through this computer's Internet connection**", o "Home networking connection:" pasirenkamas tas kuris yra "Microsoft Virtual WiFi Miniport Adapter"
+5. Ant adapterio, kuris turi internetą **Sharing** tab'e uždedam varnele ant "**Allow other network users to connect through this computer's Internet connection**", o **Home networking connection:** pasirenkamas tas kuris yra **Microsoft Virtual WiFi Miniport Adapter**
 
 6. Jungiamės prie naujo SSID
 
